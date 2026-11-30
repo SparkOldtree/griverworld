@@ -375,5 +375,11 @@
     "title": "AI一周连破四道数学题（AI夜读11.27）",
     "digest": "OpenAI 把矩阵乘法指数钉死 9/4；谷歌一条 Prompt 产出 274 页论文；智谱与月之暗面双双推迟旗舰；达利欧警告别把伟大技术当成伟大投资。",
     "pushedAt": "2026-11-27T10:01:42.076Z"
+  },
+  "2026-11-30": {
+    "media_id": "vLBQfF8DVid06M94PLZVZOfsPEadYV4oe5euwFzEFTyQoK5kG1GZL33uugC5T7tO",
+    "title": "Claude三天搬完AMD内核（AI夜读11.30）",
+    "digest": "六到十二个月的活压缩到三天；OpenAI 反诉苹果 81 页；中国电信 8192 卡开源 2850 亿模型；自进化智能体被 20 个投毒任务攻破。",
+    "pushedAt": "2026-11-30T01:00:38.584Z"
   }
 }
