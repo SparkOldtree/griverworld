@@ -293,11 +293,6 @@
     "digest": "Anthropic 路演今日开启、估值最高 1.5 万亿美元，前一夜刚发 Fable 5.2 并降价两成；千个子智能体八天造出可启动操作系统；谷歌一次补齐两款 TPU。",
     "pushedAt": "2026-11-10T01:09:31.564Z"
   },
-  "_cover": {
-    "hash": "8d560d2bf01dc37b94ff576f9105a9a0",
-    "media_id": "vLBQfF8DVid06M94PLZVZMsrZ7i4hz6ra11m9Zj_dns0kC_0415oqiciQEfYVmaZ",
-    "uploadedAt": "2026-11-26T01:17:01.545Z"
-  },
   "2026-11-11": {
     "media_id": "vLBQfF8DVid06M94PLZVZFJL__CRpw0hycHZbbw8i4bmbSXVIGu35Bsv9Gnng0kY",
     "title": "最强模型上线，财报却先崩了（AI夜读11.11）",
@@ -381,5 +376,16 @@
     "title": "Claude三天搬完AMD内核（AI夜读11.30）",
     "digest": "六到十二个月的活压缩到三天；OpenAI 反诉苹果 81 页；中国电信 8192 卡开源 2850 亿模型；自进化智能体被 20 个投毒任务攻破。",
     "pushedAt": "2026-11-30T01:00:38.584Z"
+  },
+  "_cover": {
+    "hash": "8d560d2bf01dc37b94ff576f9105a9a0",
+    "media_id": "vLBQfF8DVid06M94PLZVZAnbA9UaAu-QuZui5WNynmSQzYxL1Z6grFJuhhYJv6no",
+    "uploadedAt": "2026-12-01T01:01:47.740Z"
+  },
+  "2026-12-01": {
+    "media_id": "vLBQfF8DVid06M94PLZVZBD4SFF_5OYGSrZXOztMIBtcjTPcZvjg1S2GF8C58yrl",
+    "title": "两家巨头同日踩刹车（AI夜读12.1）",
+    "digest": "Anthropic 推迟预训练六周，OpenAI 同日提议给超级智能设限；自己却只等了 14 天；后量子密码论文与 CIRG 评估同日到场。",
+    "pushedAt": "2026-12-01T01:01:51.492Z"
   }
 }
