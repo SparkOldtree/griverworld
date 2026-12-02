@@ -36,6 +36,14 @@ function regionBadgeClass(region: string): string {
     韩国: 'bg-teal-50 text-teal-600 ring-teal-200 dark:bg-teal-950/40 dark:text-teal-300 dark:ring-teal-900',
     中国香港: 'bg-orange-50 text-orange-600 ring-orange-200 dark:bg-orange-950/40 dark:text-orange-300 dark:ring-orange-900',
     欧元区: 'bg-lime-50 text-lime-600 ring-lime-200 dark:bg-lime-950/40 dark:text-lime-300 dark:ring-lime-900',
+    澳大利亚: 'bg-amber-50 text-amber-600 ring-amber-200 dark:bg-amber-950/40 dark:text-amber-300 dark:ring-amber-900',
+    巴西: 'bg-green-50 text-green-600 ring-green-200 dark:bg-green-950/40 dark:text-green-300 dark:ring-green-900',
+    墨西哥: 'bg-rose-50 text-rose-600 ring-rose-200 dark:bg-rose-950/40 dark:text-rose-300 dark:ring-rose-900',
+    智利: 'bg-cyan-50 text-cyan-600 ring-cyan-200 dark:bg-cyan-950/40 dark:text-cyan-300 dark:ring-cyan-900',
+    印度尼西亚: 'bg-orange-50 text-orange-600 ring-orange-200 dark:bg-orange-950/40 dark:text-orange-300 dark:ring-orange-900',
+    越南: 'bg-red-50 text-red-600 ring-red-200 dark:bg-red-950/40 dark:text-red-300 dark:ring-red-900',
+    马来西亚: 'bg-teal-50 text-teal-600 ring-teal-200 dark:bg-teal-950/40 dark:text-teal-300 dark:ring-teal-900',
+    新加坡: 'bg-fuchsia-50 text-fuchsia-600 ring-fuchsia-200 dark:bg-fuchsia-950/40 dark:text-fuchsia-300 dark:ring-fuchsia-900',
   };
   return map[region] ?? 'bg-zinc-50 text-zinc-600 ring-zinc-200 dark:bg-zinc-900 dark:text-zinc-400 dark:ring-zinc-800';
 }

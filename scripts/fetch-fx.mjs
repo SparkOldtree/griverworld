@@ -48,11 +48,12 @@ async function fetchJson(url) {
   }
 }
 
-/** 抓取 ECB 参考汇率（日频）→ 解析为 { date: { SYMBOL: rate } } */
+/** 抓取 ECB 参考汇率（日频）→ 解析为 { date: { SYMBOL: rate } }（仅 ECB 覆盖币种） */
 async function fetchFxRates() {
   const start = new Date();
   start.setDate(start.getDate() - HISTORY_DAYS);
-  const url = `${API_BASE}/${fmtDate(start)}..${fmtDate(new Date())}?base=USD&symbols=${FX_META.map((m) => m.symbol).join(',')}`;
+  const symbols = FX_META.filter((m) => m.source === 'frankfurter').map((m) => m.symbol).join(',');
+  const url = `${API_BASE}/${fmtDate(start)}..${fmtDate(new Date())}?base=USD&symbols=${symbols}`;
 
   // 1) Node fetch + 重试（跟随重定向）
   for (let i = 0; i < 3; i++) {
@@ -85,6 +86,59 @@ async function fetchFxRates() {
   throw lastErr;
 }
 
+/** 抓取新浪离岸外汇日 K 线（ECB 未覆盖币种，如 CLP/VND）
+ *  接口：NewForexService.getDayKLine?symbol=fx_susd{sym}，JSONP 文本
+ *  行格式：date,open,low,high,close（逗号分隔，竖线分行） */
+const SINA_FX_URL = 'https://vip.stock.finance.sina.com.cn/forex/api/jsonp.php/var%20t=/NewForexService.getDayKLine';
+
+async function fetchSinaFxKline(meta) {
+  const symbol = `fx_susd${meta.symbol}`;
+  const url = `${SINA_FX_URL}?symbol=${symbol}`;
+  let text = null;
+
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(url, {
+        signal: AbortSignal.timeout(25000),
+        headers: { 'User-Agent': UA, Referer: 'https://finance.sina.com.cn' },
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      text = await res.text();
+      break;
+    } catch (e) {
+      if (verbose) console.log(`  ↳ sina 重试 ${i + 1}: ${e.message}`);
+      await new Promise((r) => setTimeout(r, 1500 * (i + 1)));
+    }
+  }
+
+  if (text == null) {
+    // curl 兜底
+    const out = execFileSync('curl', ['-sL', '--max-time', '25', '-A', UA, '-e', 'https://finance.sina.com.cn', url], {
+      encoding: 'utf8',
+      timeout: 35000,
+    });
+    text = out;
+  }
+
+  const m = text.match(/"([^"]+)"/);
+  if (!m) throw new Error('新浪 K 线返回结构异常');
+
+  const cutoff = new Date();
+  cutoff.setDate(cutoff.getDate() - HISTORY_DAYS);
+  const cutoffStr = fmtDate(cutoff);
+  const daily = [];
+  for (const row of m[1].split('|')) {
+    if (!row) continue;
+    const [date, , , , close] = row.split(',');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date < cutoffStr) continue;
+    const v = Number(close);
+    if (!Number.isFinite(v) || v <= 0) continue;
+    daily.push({ trade_date: date, close: Math.round(v * 10000) / 10000 });
+  }
+  if (daily.length === 0) throw new Error('未解析到任何日度数据');
+  return daily;
+}
+
 async function main() {
   const dbErr = getFxDbInitError();
   if (dbErr) {
@@ -102,14 +156,20 @@ async function main() {
     const sym = meta.symbol;
     const tag = `[${meta.code}] ${meta.name} (${sym})`;
     try {
-      // 日频 → 日度收盘序列（直接入库，不做月度聚合）
-      const daily = [];
-      for (const date of dates) {
-        const v = Number(ratesByDate[date]?.[sym]);
-        if (!Number.isFinite(v) || v <= 0) continue;
-        daily.push({ trade_date: date, close: Math.round(v * 10000) / 10000 });
+      let daily;
+      if (meta.source === 'sina') {
+        // ECB 未覆盖币种（CLP/VND）：走新浪离岸市场日 K 线
+        daily = await fetchSinaFxKline(meta);
+      } else {
+        // ECB 参考汇率：日频 → 日度收盘序列（直接入库，不做月度聚合）
+        daily = [];
+        for (const date of dates) {
+          const v = Number(ratesByDate[date]?.[sym]);
+          if (!Number.isFinite(v) || v <= 0) continue;
+          daily.push({ trade_date: date, close: Math.round(v * 10000) / 10000 });
+        }
+        if (daily.length === 0) throw new Error('未解析到任何日度数据');
       }
-      if (daily.length === 0) throw new Error('未解析到任何日度数据');
 
       clearFxSeries(meta.code);
       for (const s of daily) upsertFxSeries(meta.code, s.trade_date, s.close);
