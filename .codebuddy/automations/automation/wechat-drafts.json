@@ -387,5 +387,11 @@
     "title": "两家巨头同日踩刹车（AI夜读12.1）",
     "digest": "Anthropic 推迟预训练六周，OpenAI 同日提议给超级智能设限；自己却只等了 14 天；后量子密码论文与 CIRG 评估同日到场。",
     "pushedAt": "2026-12-01T01:01:51.492Z"
+  },
+  "2026-12-02": {
+    "media_id": "vLBQfF8DVid06M94PLZVZOpZuDPRz4pcsZ66eneFagDMc1jkn5e3ced7dTyNr5-K",
+    "title": "一边放1.1万亿权重，一边募不齐200亿（AI夜读12.2）",
+    "digest": "亚马逊开源 1.1 万亿参数 Ergo 冲上全球开源第二；同一天 OpenAI 融资估值下调 1500 亿、今年要烧 450 亿；阶跃 Step 5 用 27B 激活称万亿以下第一。",
+    "pushedAt": "2026-12-02T01:01:10.463Z"
   }
 }
