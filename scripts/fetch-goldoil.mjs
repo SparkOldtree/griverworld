@@ -27,7 +27,13 @@ const UA =
 const SINA_GLOBAL_URL = 'https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20t=/GlobalFuturesService.getGlobalFuturesDailyKLine';
 const SINA_INNER_URL = 'https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20t=/InnerFuturesNewService.getDailyKLine';
 const SINA_REFERER = 'https://finance.sina.com.cn';
-const TREASURY_URL = 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv';
+const TREASURY_URL = 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives';
+// 财政部 2026-12 网站改版：旧查询式 CSV 端点（daily-treasury-rates.csv/<年>/all?type=...）已 404 下线，
+// 新出口为按年归档的静态 CSV 文件，type 需映射为归档文件名前缀
+const TREASURY_ARCHIVE_BASES = {
+  daily_treasury_yield_curve: 'par-yield-curve-rates', // 名义收益率曲线，列 "10 Yr"
+  daily_treasury_real_yield_curve: 'par-real-yield-curve-rates', // TIPS 实际收益率曲线，列 "10 YR"
+};
 
 async function fetchText(url, referer, timeoutMs = 25000) {
   const ctrl = new AbortController();
@@ -106,7 +112,9 @@ async function fetchTreasury(type, column) {
   const cutoff = cutoffDate();
   const map = new Map(); // date -> value（同年份重复请求不会发生，跨年安全）
   for (const year of years) {
-    const url = `${TREASURY_URL}/${year}/all?type=${type}&field_tdr_date_value=${year}&page&_format=csv`;
+    const archiveBase = TREASURY_ARCHIVE_BASES[type];
+    if (!archiveBase) throw new Error(`未知的财政部数据类型 ${type}`);
+    const url = `${TREASURY_URL}/${archiveBase}-${year}.csv`;
     const text = await fetchText(url, null, 30000);
     const lines = text.trim().split(/\r?\n/);
     if (lines.length < 2) throw new Error(`CSV 行数异常（${year}）`);
