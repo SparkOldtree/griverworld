@@ -399,5 +399,11 @@
     "title": "AI开始造AI，12亿种子轮才敢这么玩（AI夜读12.3）",
     "digest": "Jeff Dean 的公司 4 个月拿 12 亿美元押注 AI 改进 AI；Claude 交出的黎曼猜想证明 25 万页没人能读完；Perplexity 抓到自主 AI 黑客。",
     "pushedAt": "2026-12-03T01:01:25.932Z"
+  },
+  "2026-12-04": {
+    "media_id": "vLBQfF8DVid06M94PLZVZMJm-4LQpYXEre69KXf9DFrOwAbyRqnjyYNDlb1Yukpi",
+    "title": "2.74万亿参数，只激活660亿（AI夜读12.4）",
+    "digest": "MiniMax M4 登顶开源第一；ChatGPT 四周年 44 万亿市值对 1.3 万亿账单；小鹏机器人 30 万一台、毛利 50%；达莫达兰说别再玩 ARR。",
+    "pushedAt": "2026-12-04T01:01:42.661Z"
   }
 }
