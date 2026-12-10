@@ -1,5 +1,14 @@
 # Automation 执行记录
 
+## 2026-12-10（每日AI资讯 + 公众号推送成功）
+- 定时任务恢复观察：automation_runs 显示 12-10 09:00:49 有 IN_PROGRESS 运行记录，未再出现 12-08/12-09 的 `Automation session setup failed: Automation model is not allowed for this workspace`，说明用户把 model_id 改为 auto 后会话已能正常启动；该 run 在本次收尾时仍为 IN_PROGRESS，最终 success 待下一轮 DB 复核。去重窗口 12-05~12-09
+- 产出：content/news/daily-news-2026-12-10.md（31484 字节，156 行），提交 0c9318c、推送 GitHub main（750513e..0c9318c）；服务器 git pull 后 HEAD=0c9318c，curl https://griver.world/news/daily-news-2026-12-10 返回 200
+- 自检：frontmatter 合规（title/date、summary 138 字 ≤150、tags 固定 5 项），6 个内容板块 H2 + 信息来源齐全，无 PART 残留、「大白话：」0 命中，6 个引用块最长 250 字全部 ≤300，融资深读块 250 字，3 篇论文均附 arXiv 原文链接（2612.12138 / 2612.13385 / 2612.12108，后者补做 WebFetch 复核标题、作者、12-07 提交与摘要数字），来源链接 32 条；剔除 URL 后年份仅 2026-2028（「2000」为 MMAE 评测样本数），「同伴制裁」为多智能体激励机制术语、非政治内容
+- 板块要点：行业动态 5 条（谷歌企业版 Gemini 与团队 Minis 独立账号、OpenAI Dots 专属邮箱与推理耗电中位数 0.33 瓦时/均值 2.9 瓦时、三星约 145 亿美元收购 Modexus、Anthropic 多智能体治理 23/24 小时触配额上限）；新元素 5 条（汉阳科技 Yarbo 近 2 亿元融资深读·创始人黄阳·孚腾/元禾璞华/张科垚坤/谷雨嘉禾、Exa 5 亿美元 D 轮·估值 70 亿美元·Will Bryk/Jeff Wang·约 70 倍 ARR、腾讯 Hy3D PolyGen 3.0、ServiceNow 开源 CSP v0.19、昆仑万维 SkyAudio 且明确不写成「开源模型」）；GitHub 3 类（stablyai/orca 多智能体编排、Agent-Reach 信息接入、chrome-devtools-mcp 浏览器调试）；技巧「把外发动作先回显、等人回『确认』再放行」；论文 3 篇（能力非标量 RPC/PSF、7000 亿参数循环模型 MiMiMo、共享记忆写路径泄漏）
+- 声音多样性（5 人 4 类，全部出窗）：皮查伊、拉马尼（企业高管）、墨菲（投资人）、罗福莉、张正涛（研究者/中国声音）；grep 12-04~12-09 无同名重复，Karpathy 未用（12-07 已用，3 天间隔合规）；技巧与近 5 天的人为设断点/说明书做减法/分块交付物区分在「不可逆外发动作的闸门」
+- 公众号：简报 .codebuddy/wechat/briefs/2026-12-10.md，title「谷歌企业版Gemini全球上线（AI夜读12.10）」（硬新闻类，12-09 为抓眼球类，轮换合规），digest 88 字、声明行已含、6 条要点；脚本自动裁掉文末信息来源、复用已上传封面素材、未生成封面，推送一次成功，media_id: vLBQfF8DVid06M94PLZVZP0rfH25wrwPKvJh17107Nj4y_oWBnmfMpQxGVIdYdAi
+- 经验：① 检索阶段未核过 abs 页的论文（2612.12108）补一次 WebFetch，能同时验证标题、作者、提交日期与摘要数字，避免正文细节与原文不符；② 年份扫描必须先剔除 URL，且把「2000 条评测」这类样本数与旧新闻年份区分开；③ 工作区仍有大量无关 dirty/untracked 文件，提交前用 git status --short -- <当日目标文件> 确认，只 add 当日产物；④ 定时任务从 setup failed 转为 IN_PROGRESS 即说明模型权限问题已解，但最终成功仍要看 result_success，不要提前宣布修复完成
+
 ## 2026-12-09（定时任务启动失败后手动补跑，每日AI资讯 + 公众号推送成功）
 - 周三补跑：定时任务 08:59 启动失败（automation_runs 记录 `Automation session setup failed: Automation model is not allowed for this workspace`），用户已把 model_id 改为 auto（DB 已验证），后续定时运行是否恢复正常待 12-10 08:59 观察；本次为交互会话手动补跑。去重窗口 12-04~12-08
 - 产出：content/news/daily-news-2026-12-09.md（28287 字节，152 行），提交 602f3dd、推送 GitHub main（3c4d4f3..602f3dd）；4b 线上部署 git pull 一次成功（服务器 HEAD=602f3dd、curl 200）。frontmatter 自检通过（summary 113 字），禁用词与 2025 及以前年份零命中（唯一 2019 是虎嗅 URL 编号），「大白话：」零命中，10 个引用块最长 236 字全部 ≤300，3 篇论文均附 arXiv 原文链接
