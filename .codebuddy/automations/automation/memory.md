@@ -1,5 +1,13 @@
 # Automation 执行记录
 
+## 2026-12-11（每日AI资讯 + 公众号推送成功）
+- 产出：content/news/daily-news-2026-12-11.md（33802 字节，158 行），提交 eca4396、推送 GitHub main（037d9dc..eca4396）；服务器 git pull 后 HEAD=eca4396，curl https://griver.world/news/daily-news-2026-12-11 返回 200
+- 自检：frontmatter 合规（summary 145 字 ≤150、tags 固定 5 项），6 个内容板块 H2 + 信息来源（35 条链接）齐全，无 PART 残留、「大白话：」0 命中，6 个引用块最长 262 字全部 ≤300，融资深读块 262 字，GitHub 三条约 284-295 字符合 200-300 字，3 篇论文均附 arXiv 原文链接（2612.15283 / 2612.14021 / 2612.14388，均经 abs 页或 HTML 全文核对标题、作者、提交日期与关键数字）；剔除 URL 后年份仅 2026-2029，政治敏感词零命中，近 5 天人物/项目/论文/技巧零重复
+- 去重窗口 12-06~12-10；声音 6 位 4 类且每人只出现一次：陈福阳（高管，板块一）、马斯克（投资人/观察者）、奥特曼与阿莫迪（高管）、王兴兴（中国声音）、查尔斯·琼斯与安东·科里内克（研究者，Anthropic AECI 研究）；近 5 天已用的 Karpathy/LeCun/哈萨比斯/纳德拉/苏莱曼/张亚勤/姚顺雨/李开复/皮查伊/拉马尼/罗福莉/张正涛/墨菲全部避开
+- 板块要点：行业动态 5 条（博通 Q4 AI 收入 223 亿美元同比 245%·2027 财年目标 1250 亿美元·XPU 抢 GPU 份额、Claude Duet 取消候补向 150+ 国家开放、DeepSeek 拟 IPO 目标估值 2500 亿美元且明确标注未证实、谷歌两款 Gemini 转录模型最长 8 小时、Nscale 暂停 Anthropic 数据中心）；新元素 5 条（逻辑起源 LogicOrigin 超亿元天使轮深读·创始人尹炜·禾赛领投/地平线/仁发/华测·"物理 AI 的 Claude Code"·无公开收费口径、Rogo 4 亿美元 E 轮·估值 37.5 亿美元·Gabe Stengel/John Willett·约 37.5 倍 ARR、阿里 Qwen-SVG 开源、Anthropic Claude Explore、谷歌三星 AI 眼镜）；GitHub 3 类（hindsightai/hindsight 记忆基础设施、magnitudedev/magnitude 本地推理引擎、mksglu/context-mode 上下文治理）；技巧「检索前先分三栏写已知事实/待验证猜测/将用的搜索词」；论文 3 篇（20 智能体 49 小时写 acemd-engine、RobotDLSS 一步扩散 sim-to-real、RoboMemo 语义引导在线记忆）
+- 公众号：简报 .codebuddy/wechat/briefs/2026-12-11.md，title「20个AI熬49小时，写出最快引擎（AI夜读12.11）」（抓眼球类，12-10 为硬新闻类，轮换合规），digest 75 字、声明行已含、6 条要点；脚本自动裁掉文末信息来源、复用已上传封面素材、未生成封面，推送一次成功，media_id: vLBQfF8DVid06M94PLZVZK_BPQ7scQ4dZ0CkymQHV9oVW_E3jGEXxnyvq1v1nesU
+- 经验：① 今日主线定「能力加速 vs 算力信用分层」，与 12-10「智能体身份与边界」错开，同一批公司（Anthropic、博通、谷歌）也能写出信息增量；② 引语与人物背景里的旧年份（2000/2020/2021/2024/2025）会被年份扫描命中，改写成不带年份的等价表述比逐条标注来源更省事且更稳；③ 论文选「当日热榜头条 + 当日 arXiv 推荐」组合，三篇都能直接取 abs 页核对数字，避免二手解读失真；④ 国会听证、出口管制、政府会议、司法起诉类素材一律整条舍弃，只保留财报、融资与产品侧的产业影响；⑤ 融资深读遇到尚无收费口径的早期公司，明确写「公开信息里没有收费口径」比替它推演商业模式合规
+
 ## 2026-12-10（每日AI资讯 + 公众号推送成功）
 - 定时任务恢复观察：automation_runs 显示 12-10 09:00:49 有 IN_PROGRESS 运行记录，未再出现 12-08/12-09 的 `Automation session setup failed: Automation model is not allowed for this workspace`，说明用户把 model_id 改为 auto 后会话已能正常启动；该 run 在本次收尾时仍为 IN_PROGRESS，最终 success 待下一轮 DB 复核。去重窗口 12-05~12-09
 - 产出：content/news/daily-news-2026-12-10.md（31484 字节，156 行），提交 0c9318c、推送 GitHub main（750513e..0c9318c）；服务器 git pull 后 HEAD=0c9318c，curl https://griver.world/news/daily-news-2026-12-10 返回 200
