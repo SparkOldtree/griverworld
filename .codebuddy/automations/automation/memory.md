@@ -1,5 +1,14 @@
 # Automation 执行记录
 
+## 2026-12-14（定时任务失败后手动补跑，每日AI资讯 + 公众号推送成功）
+- 定时任务状态：automation_runs 显示 12-14 10:06:45 一次运行 result_success=0，诊断 `Automation prompt did not complete successfully (stopReason: error)`；不是 12-08/12-09 的 `Automation model is not allowed for this workspace`（改 auto 后 12-10/12-11 已 success=1），本次 stopReason 根因待查。手动补跑前另有一次网络故障 `502 网络连接失败：无法解析服务器地址，请检查网络连接是否正常（getaddrinfo ENOTFOUND wb.tencentbuddy.com）`
+- 产出：content/news/daily-news-2026-12-14.md（35165 字节，159 行），提交 6e7ab97、推送 GitHub main（978cd9c..6e7ab97）；服务器 git pull 后 HEAD=6e7ab97，curl https://griver.world/news/daily-news-2026-12-14 返回 200
+- 自检：frontmatter 合规（summary 121 字 ≤150、tags 固定 5 项），6 个内容板块 H2 + 信息来源（39 条链接）齐全，无 PART 残留、「大白话：」0 命中，10 个引用块最长 280 字全部 ≤300，融资深读块 272 字，GitHub 三条约 244-282 字，3 篇论文均附 arXiv 原文链接（2612.17181 / 2612.16984 / 2612.17333，均经 abs 页核对标题、作者、提交日期与关键数字），剔除 URL 后年份仅 2026-2027，政治敏感词零命中，近 5 天人物/项目/论文/技巧零重复
+- 去重窗口 12-07~12-11；声音 5 位 4 类且每人只出现一次：陶哲轩（研究者）、比尔·盖茨与扬·塔林（投资人/观察者）、傅盛与冯骥（中国声音/企业高管），板块一另有徐直军、张熙伟（高管）；Karpathy 未用，近 5 天已用人物全部避开
+- 板块要点：行业动态 5 条（GPT-6.3 Astra 与 Codex 持续模式、华为昇腾发货破百万与 10T 级预训练、OpenAI 12 篇数学手稿及 Lean 验证边界、企业产品收入据报落后目标 42%、苹果 AI 眼镜与桌面机器人）；新元素 5 条（子午线光年亿元级种子轮深读·创始人王鹏伟·高瓴领投/红杉中国/L2F·互联网视频训物理 AI·无公开收费口径、百曜科技半年四轮、MiniMax M Plan 接入 DeepSeek Flash、软通动力×华为 MindAgent 一体机、Anthropic 49 万份用户访谈）；X 5 条；GitHub 3 类（cloudflare/security-audit-skill 安全审计技能、HKUDS/Game-Anything 教育/训练数据生成、CopilotKit/OpenBot 自托管工作区）；技巧「把 AI 从代笔改成陪练：先自己写一版，再让它追问」；论文 3 篇（3D Coding 可执行程序综述、Search-Engine Bench、Mini-Frontier-Lab 长程 RSI 基准）
+- 公众号：简报 .codebuddy/wechat/briefs/2026-12-14.md，title「GPT-6.3发布，昇腾发货破百万（AI夜读12.14）」（硬新闻类，12-11 为抓眼球类，轮换合规），digest 74 字、声明行已含、6 条要点；脚本自动裁掉文末信息来源、复用已上传封面素材、未生成封面，推送一次成功，media_id: vLBQfF8DVid06M94PLZVZHqMknzUAux6uszWl__V-E5bSFmXSrAx0O0QW3VjIdAD
+- 经验：① 今日主线定「交互单位从一问一答变成一个目标 + 一段执行周期」，与 12-11「能力加速 vs 算力信用分层」错开，同期 OpenAI 与华为素材也能写出新角度；② 融资深读遇到两轮金额与估值均未披露的公司，正文明确只写「连续两轮」、不替它编数字，并在同一段说明收入规模未公开，避免口径失真；③ 引用块自检要按汉字口径计数（原始字符含英文与数字会虚高），本次深读块 310 原始字符 / 272 汉字，GitHub 条目 436-490 原始字符 / 244-282 汉字；④ 论文条目 321-356 汉字与 12-11 的 321-347 汉字一致，符合「约 300 字」口径；⑤ 媒体援引的内部数据、厂商自测口径、未经同行评审的手稿与「筹备中」硬件，均在正文内就地标注边界，不依赖文末来源说明；⑥ 定时任务 stopReason: error 与网络/模型权限均不同，补跑成功后仍需单独复查自动化运行记录，不要替它宣布成功
+
 ## 2026-12-11（每日AI资讯 + 公众号推送成功）
 - 产出：content/news/daily-news-2026-12-11.md（33802 字节，158 行），提交 eca4396、推送 GitHub main（037d9dc..eca4396）；服务器 git pull 后 HEAD=eca4396，curl https://griver.world/news/daily-news-2026-12-11 返回 200
 - 自检：frontmatter 合规（summary 145 字 ≤150、tags 固定 5 项），6 个内容板块 H2 + 信息来源（35 条链接）齐全，无 PART 残留、「大白话：」0 命中，6 个引用块最长 262 字全部 ≤300，融资深读块 262 字，GitHub 三条约 284-295 字符合 200-300 字，3 篇论文均附 arXiv 原文链接（2612.15283 / 2612.14021 / 2612.14388，均经 abs 页或 HTML 全文核对标题、作者、提交日期与关键数字）；剔除 URL 后年份仅 2026-2029，政治敏感词零命中，近 5 天人物/项目/论文/技巧零重复
