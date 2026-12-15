@@ -1,9 +1,16 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import HomeHero from "@/components/HomeHero";
 import PageBackground from "@/components/PageBackground";
 import { getAllArticles } from "@/lib/articles";
 import { getAllNews } from "@/lib/news";
+import { SITE_URL } from "@/lib/seo";
 import { getAllVideos } from "@/lib/videos";
+
+// 标题与描述沿用 layout 的站点默认值，这里只声明首页的 canonical
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 // 内容文件（content/news/、content/articles/）通过 docker volume 实时挂载，
 // 动态渲染保证新增内容无需重建镜像即可出现在首页（与 /news 页保持一致）

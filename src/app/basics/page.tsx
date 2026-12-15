@@ -1,10 +1,11 @@
-import type { Metadata } from 'next';
 import PageBackground from '@/components/PageBackground';
+import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: '基础',
-  description: '体系化的行业研报与知识资料，卡片内直接阅读。',
-};
+export const metadata = pageMetadata(
+  '/basics',
+  '基础',
+  '体系化的行业研报与知识资料，卡片内直接阅读。',
+);
 
 /** 资料卡片定义：后续新研报在此数组向下追加即可 */
 const REPORT_CARDS = [

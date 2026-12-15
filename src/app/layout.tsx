@@ -1,11 +1,26 @@
 import type { Metadata } from "next";
 import { ThemeProvider } from "@/components/theme-provider";
 import Header from "@/components/header";
+import { SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
+// 站点级默认元数据。canonical 不在这里设置：写在布局里会被全站页面继承
 export const metadata: Metadata = {
-  title: "GriverWorld",
-  description: "个人网站 - 技术文章、视频与思考",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "老树（胡晨川）：数据产品、AI与商业观察",
+    template: "%s | 老树之见",
+  },
+  description:
+    "胡晨川（公众号：老树之见）的个人网站：数据产品、AI 与商业分析的原创思考，以及每日 AI 资讯与行业访谈视频。努力让更多善良的企业用好数据。",
+  // 搜索引擎站长平台的站点所有权验证标记（删除后对应平台会失去验证）
+  verification: {
+    other: {
+      "baidu-site-verification": "codeva-LGMxWtwQUg",
+      "sogou_site_verification": "PU0u4dEXdA",
+      "msvalidate.01": "6E915533EB96CAD4DF5CE77FDCB07F1A",
+    },
+  },
 };
 
 export default function RootLayout({

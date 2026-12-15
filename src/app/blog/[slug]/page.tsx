@@ -5,9 +5,22 @@ import remarkGfm from 'remark-gfm';
 import Comments from '@/components/Comments';
 import { getArticleBySlug } from '@/lib/articles';
 import { getPageViews } from '@/lib/analytics';
+import { descriptionOf } from '@/lib/seo';
+import type { Metadata } from 'next';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const article = getArticleBySlug(slug);
+  if (!article) return {};
+  return {
+    title: article.frontmatter.title,
+    description: descriptionOf(article.frontmatter.summary, article.content),
+    alternates: { canonical: `/blog/${slug}` },
+  };
 }
 
 export default async function ArticlePage({ params }: PageProps) {

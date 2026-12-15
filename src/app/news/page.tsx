@@ -1,6 +1,13 @@
 import Link from 'next/link';
 import PageBackground from '@/components/PageBackground';
 import { getAllNews } from '@/lib/news';
+import { pageMetadata } from '@/lib/seo';
+
+export const metadata = pageMetadata(
+  '/news',
+  '每日AI资讯',
+  '每日 AI 资讯：行业动态、AI 工具、AI 新元素、论文与技巧的每日摘要。',
+);
 
 // 内容文件（content/news/）通过 docker volume 实时挂载，
 // 动态渲染保证新增资讯文件无需重建镜像即可出现在列表页

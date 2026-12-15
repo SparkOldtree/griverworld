@@ -6,6 +6,8 @@ import VideoPlayer from '@/components/VideoPlayer';
 import Comments from '@/components/Comments';
 import PageBackground from '@/components/PageBackground';
 import { getVideoBySlug } from '@/lib/videos';
+import { descriptionOf } from '@/lib/seo';
+import type { Metadata } from 'next';
 
 // 内容文件（content/videos/）通过 docker volume 实时挂载，
 // 动态渲染保证新增视频无需重建镜像即可访问详情页
@@ -13,6 +15,17 @@ export const dynamic = 'force-dynamic';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const video = getVideoBySlug(slug);
+  if (!video) return {};
+  return {
+    title: video.frontmatter.title,
+    description: descriptionOf(video.frontmatter.summary, video.content),
+    alternates: { canonical: `/videos/${slug}` },
+  };
 }
 
 export default async function VideoPage({ params }: PageProps) {

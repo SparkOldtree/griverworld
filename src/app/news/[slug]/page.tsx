@@ -4,6 +4,8 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import Comments from '@/components/Comments';
 import { getNewsBySlug } from '@/lib/news';
+import { descriptionOf } from '@/lib/seo';
+import type { Metadata } from 'next';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -11,6 +13,17 @@ interface PageProps {
 
 // 动态渲染：新增资讯 slug 无需重建镜像即可访问
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const newsItem = getNewsBySlug(slug);
+  if (!newsItem) return {};
+  return {
+    title: newsItem.frontmatter.title,
+    description: descriptionOf(newsItem.frontmatter.summary, newsItem.content),
+    alternates: { canonical: `/news/${slug}` },
+  };
+}
 
 export default async function NewsDetailPage({ params }: PageProps) {
   const { slug } = await params;

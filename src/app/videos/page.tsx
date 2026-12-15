@@ -1,6 +1,13 @@
 import Link from 'next/link';
 import PageBackground from '@/components/PageBackground';
 import { getAllVideos } from '@/lib/videos';
+import { pageMetadata } from '@/lib/seo';
+
+export const metadata = pageMetadata(
+  '/videos',
+  '视频',
+  '老树之见的访谈与讲解视频：AI 创业、算力、芯片产业链与经济话题的深度对谈。',
+);
 
 // 内容文件（content/videos/）通过 docker volume 实时挂载，
 // 动态渲染保证新增视频文件无需重建镜像即可出现在列表页
