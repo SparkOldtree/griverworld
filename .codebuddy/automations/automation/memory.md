@@ -1,5 +1,13 @@
 # Automation 执行记录
 
+## 2026-12-15（每日AI资讯 + 公众号推送成功）
+- 产出：content/news/daily-news-2026-12-15.md（39315 字节，163 行），提交 75ddddc、推送 GitHub main（8ffac67..75ddddc）；服务器 git pull 后 HEAD=75ddddc，curl https://griver.world/news/daily-news-2026-12-15 返回 200
+- 自检：frontmatter 合规（summary 140 字 ≤150、tags 固定 5 项），6 个内容板块 H2 + 信息来源（39 条链接）齐全，无 PART 残留、「大白话：」0 命中，14 个引用块最长 300 字全部 ≤300，融资深读块 295 字，GitHub 三条 280-297 字符合 200-300 字，3 篇论文均附 arXiv 原文链接（2612.03329 / 2612.15097 / 2612.17072，均经 abs 页核对标题、作者、提交日期与关键数字），剔除 URL 后年份仅 2026/2027/2030，政治敏感词零命中，近 5 天人物/项目/论文/技巧零重复
+- 去重窗口 12-08~12-14；声音 5 位 4 类且每人只出现一次：李飞飞、Jim Fan（研究者/科学家）、格雷格·布罗克曼（公司高管）、Garry Tan（投资人/观察者）、许华哲（中国声音/研究者）；近 5 天已用陶哲轩/比尔·盖茨/扬·塔林/傅盛/冯骥/徐直军/张熙伟/阿莫迪/苏莱曼/纳德拉/皮查伊/马斯克/奥特曼/王兴兴/杨立昆等全部避开，Karpathy 未用
+- 板块要点：行业动态 5 条（OpenAI Skydive 语音操控 Mac·17/26 倍与额度表、谷歌 Gemini agent 单线程与缓存写入 1.25 倍计价、DeepSeek-V4.1-Flash-1214 英伟达+昇腾 950DT 联合训练、甲骨文 Q2 云基础设施 +146% 但自由现金流 -244 亿美元、Apple 智能国行接入千问与 iOS 27.3）；新元素 5 条（悉智科技近 1.5 亿元 A+ 轮深读·创始人刘波·智微基金领投·汽车功率模块迁移算力板载电源·算力业务无明确订单、微面科技超亿元天使轮与王沛雨加盟、可灵 Kling 4.5 Preview 45 秒与样片模式、商汤日日新 6.9 Flash 定价、Kara 820 万美元种子轮人造钻石散热）；GitHub 3 类（paperclipai/paperclip Agent 团队治理、arjun988/blender-skills 95 个技能包、heygen-com/hyperframes HTML 写视频框架）；技巧「先出样片，再出正片：把额度花在改方向上」；论文 3 篇（FantasticML 48 题专家验证、WeMM-Embedding-Omni 全模态嵌入、OpenSauce 机器人技能迁移）
+- 公众号：简报 .codebuddy/wechat/briefs/2026-12-15.md，title「说句话就接管电脑，比旧版快26倍（AI夜读12.15）」（抓眼球类，12-14 为硬新闻类，轮换合规），digest 90 字、声明行已含、6 条要点；脚本自动裁掉文末信息来源、复用已上传封面素材、未生成封面，推送一次成功，media_id: vLBQfF8DVid06M94PLZVZMun-GUzqBa2TfEEfUCINaeAAnr-aeNOGu-TSt5exbN3
+- 经验：① 今日主线定「模型开始替你操作电脑，账本开始按额度/缓存/件数算」，与 12-14「交互单位变成一个目标 + 一段执行周期」错开，同一批公司（OpenAI、谷歌、DeepSeek）也有信息增量；② 融资深读把"约 20 亿元海外订单"与"算力业务测试中无明确订单"明确切开，避免把汽车业务收入误算成 AI 电源收入；③ 自检按汉字口径（原始字符含英文与数字会虚高），本次首稿 summary 157、深读 327、GitHub 一条 374、三篇论文 413-465 汉字，逐项收紧到 140/295/280-297/353-364；④ 旧年份扫描命中"公司 2022 年正式运营"，改成不带年份的等价表述即可，比逐条标注来源省事；⑤ 涉及参议员/国会/出口管制/政府会议的素材整条舍弃，只保留财报、融资、产品与论文侧的产业影响；⑥ X 声音优先取「一周内 X 原帖汇总」类长文（本次为 41 位大佬实测汇总），能一次拿到多位不同类别且带原话的人物，比逐个搜单人更高效
+
 ## 2026-12-14（定时任务失败后手动补跑，每日AI资讯 + 公众号推送成功）
 - 定时任务状态：automation_runs 显示 12-14 10:06:45 一次运行 result_success=0，诊断 `Automation prompt did not complete successfully (stopReason: error)`；不是 12-08/12-09 的 `Automation model is not allowed for this workspace`（改 auto 后 12-10/12-11 已 success=1），本次 stopReason 根因待查。手动补跑前另有一次网络故障 `502 网络连接失败：无法解析服务器地址，请检查网络连接是否正常（getaddrinfo ENOTFOUND wb.tencentbuddy.com）`
 - 产出：content/news/daily-news-2026-12-14.md（35165 字节，159 行），提交 6e7ab97、推送 GitHub main（978cd9c..6e7ab97）；服务器 git pull 后 HEAD=6e7ab97，curl https://griver.world/news/daily-news-2026-12-14 返回 200
