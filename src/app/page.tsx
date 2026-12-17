@@ -125,6 +125,13 @@ export default function Home() {
             </div>
           </div>
         </div>
+
+        <p
+          className="mx-auto mt-12 max-w-5xl px-4 text-center text-sm text-white"
+          style={{ textShadow: '0 1px 6px rgba(0,0,0,0.4)' }}
+        >
+          个人邮箱：huchenchuan@hotmail.com
+        </p>
       </section>
     </div>
   );

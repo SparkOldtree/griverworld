@@ -5,8 +5,8 @@ import Link from 'next/link';
 
 const NAV_BUTTONS = [
   { label: '资讯', href: '/news' },
-  { label: '养料', href: '/videos' },
-  { label: '思索', href: '/blog' },
+  { label: '视频', href: '/videos' },
+  { label: '文章', href: '/blog' },
   { label: '行动', href: '/action' },
   { label: '宏观', href: '/indicators' },
   { label: '市场', href: '/invest' },
@@ -24,6 +24,13 @@ export default function HomeHero() {
       >
         GriverWorld is growing
       </h1>
+
+      <p
+        className="mt-6 text-sm italic text-white sm:text-base"
+        style={{ textShadow: '0 1px 8px rgba(0,0,0,0.45)' }}
+      >
+        努力跟上AI时代，在商业数据中探寻价值
+      </p>
 
       {/* 点击弹出/收起公众号二维码 */}
       <button
