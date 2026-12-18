@@ -90,6 +90,14 @@
 - 2026-08-22（每日资讯生成）
 - 2026-08-21（每日资讯生成）
 
+## 2026-12-18（每日AI资讯 + 公众号推送成功）
+- 产出：content/news/daily-news-2026-12-18.md（37449 字节，162 行），提交 ae30e57、推送 GitHub main（e064b07..ae30e57）；服务器 git pull 后 HEAD=ae30e57，curl https://griver.world/news/daily-news-2026-12-18 返回 200
+- 自检：frontmatter 合规（summary 71 汉字 ≤150、tags 固定 5 项），6 个内容板块 H2 + 信息来源（35 条链接）齐全，「大白话：」0 命中，6 组引用块最长 298 字 ≤300，融资深读 298 字、GitHub 三条 231/273/276 字均在 200-300，3 篇论文均附 arXiv 原文链接且经 abs 页核对（2612.05657 / 2612.27215 / 2612.25979），政治敏感词零命中，剔除 URL 后年份仅 2026/2027，近 5 天论文/GitHub/技巧零重复
+- 去重窗口 12-11~12-17；声音 6 位 4 类且每人只作一次观点呈现：张亚勤（研究者/科学家、中国声音）、Hamel Husain（研究者/观察者）、贾斯汀·博伊塔诺、安迪·贾西、Alexandr Wang（公司高管）、Elad Gil（投资人/观察者）；近 5 天已用 Ilya Sutskever、Yoshua Bengio、唐杰、clem、谭待、梁汝波、Jack Clark、Nathan Lambert、吴恩达、李飞飞、Jim Fan 等全部避开，Karpathy 未用
+- 板块要点：行业动态 5 条（美光 FY27Q1 营收 636.1 亿美元增 366% 毛利 86.7%、英伟达 130 亿美元收购 Hugging Face 承诺中立、Mistral 5 Nano/Flash 预览、阿里 MaaS ARR 超 300 亿元、Anthropic Claude Conjectures 最高 1 亿美元）；新元素 5 条覆盖公司融资/产品/技术/商业模式（星能玄光数亿元 A3 轮深读·创始人孙玄与 CEO 杨智达·数字孪生 7 小时压到 10.8 秒、Claude Quick Write、AI2 MolmoWeb2、Kimi K3 下架、安卓本地复刻 Skydive）；GitHub 3 类（BitterSecurity/Decepticon 红队智能体、Graphify-Labs/graphify 代码库知识图谱技能、NVlabs/FastGen 生成加速框架）；技巧「先喂一错一对：把验收器校准了再打分」；论文 3 篇（HarnessTax 外壳税、Causal PDD 视频蒸馏、SeamPrune 驾驶 VLA 视觉剪枝）
+- 经验：① 12-18 素材中涉管制、立法、诉讼、政府会议、白宫协议与出口限制的条目整条舍弃，英伟达收购 HF 一条只保留博伊塔诺关于社区信任、平台互通与算力需求的商业表述；② 融资深读把「尚未发电」与已收的三笔钱（工程试制订单、子系统供货、研发工具省机时）明确切开，并标注 1 亿摄氏度是工程目标、金额与订单均为公司自述；③ 首稿融资深读块 322 汉字、注释块混入英文 replaces，分别收紧到 298 并改回中文，说明自检脚本对引用块按「连续 > 行成组」计数是必要的
+- 公众号：简报 .codebuddy/wechat/briefs/2026-12-18.md，标题「美光营收增366%，英伟达守住中立（AI夜读12.18）」（硬新闻类，12-17 为抓眼球类，轮换合规），digest 85 字符、声明行已含、6 条要点；未生成当日封面、复用已上传封面素材，脚本自动裁掉文末信息来源，推送一次成功，media_id vLBQfF8DVid06M94PLZVZOUVeWn3b4aGI_DZ-X2hafVRtrh8iG7CmiRp7SkLt84-
+
 ## 2026-12-17（每日AI资讯 + 公众号推送成功）
 - 产出：content/news/daily-news-2026-12-17.md（39342 字节，165 行），提交 e0d7c41、推送 GitHub main（a8a8251..e0d7c41）；服务器 git pull 后 HEAD=e0d7c41，curl https://griver.world/news/daily-news-2026-12-17 返回 200
 - 自检：frontmatter 合规（summary 87 汉字 ≤150、tags 固定 5 项），6 个内容板块 H2 + 信息来源（37 条链接）齐全，「大白话：」0 命中，6 组引用块最长 288 字 ≤300，融资深读 288 字、GitHub 三条 240/240/270 字符合 200-300，3 篇论文均附 arXiv 原文链接且经 abs 页核对（2612.25075 / 2612.24280 / 2612.24502），政治敏感词零命中，剔除 URL 后无 2025 及更早年份资讯，近 5 天论文/GitHub/技巧零重复
