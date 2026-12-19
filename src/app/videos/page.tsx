@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/seo';
 
 export const metadata = pageMetadata(
   '/videos',
-  '视频',
+  '视频访谈与讲解：AI、算力与经济',
   '老树之见的访谈与讲解视频：AI 创业、算力、芯片产业链与经济话题的深度对谈。',
 );
 

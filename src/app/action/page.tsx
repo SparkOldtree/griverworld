@@ -1,6 +1,11 @@
+import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
 
-export const metadata = pageMetadata('/action', '行动', '老树之见的行动倡议：不要多想，先做起来。');
+// 本页目前只有一句口号，没有可被收录的内容，因此设为不收录；充实内容后可移除 robots 配置
+export const metadata: Metadata = {
+  ...pageMetadata('/action', '行动', '老树之见的行动倡议：不要多想，先做起来。'),
+  robots: { index: false, follow: true },
+};
 
 export default function ActionPage() {
   return (

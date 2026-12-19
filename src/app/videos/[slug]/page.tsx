@@ -5,7 +5,7 @@ import remarkGfm from 'remark-gfm';
 import VideoPlayer from '@/components/VideoPlayer';
 import Comments from '@/components/Comments';
 import PageBackground from '@/components/PageBackground';
-import { getVideoBySlug } from '@/lib/videos';
+import { getRelatedVideos, getVideoBySlug } from '@/lib/videos';
 import { descriptionOf } from '@/lib/seo';
 import type { Metadata } from 'next';
 
@@ -35,6 +35,8 @@ export default async function VideoPage({ params }: PageProps) {
   if (!video) {
     notFound();
   }
+
+  const relatedVideos = getRelatedVideos(video.slug);
 
   return (
     <div>
@@ -122,6 +124,38 @@ export default async function VideoPage({ params }: PageProps) {
                 {video.content}
               </ReactMarkdown>
             </article>
+          )}
+
+          {/* 相关视频：按共同标签选取，同时为页面提供可被搜索引擎读取的文字与站内链接 */}
+          {relatedVideos.length > 0 && (
+            <section className="mt-10">
+              <h2 className="mb-4 text-base font-semibold text-white">相关视频</h2>
+              <ul className="grid gap-3 sm:grid-cols-2">
+                {relatedVideos.map((item) => (
+                  <li key={item.slug}>
+                    <Link
+                      href={`/videos/${item.slug}`}
+                      className="group block h-full rounded-xl border border-white/15 bg-white/5 p-4 transition-colors hover:bg-white/10"
+                    >
+                      <h3 className="text-sm font-semibold leading-snug text-white transition-opacity group-hover:opacity-75">
+                        {item.frontmatter.title}
+                      </h3>
+                      <time
+                        dateTime={item.frontmatter.date}
+                        className="mt-1 block text-xs text-zinc-300"
+                      >
+                        {item.frontmatter.date}
+                      </time>
+                      {item.frontmatter.summary && (
+                        <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-zinc-200">
+                          {item.frontmatter.summary}
+                        </p>
+                      )}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
           )}
 
           {/* 评论 */}

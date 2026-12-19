@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/seo';
 
 export const metadata = pageMetadata(
   '/news',
-  '每日AI资讯',
+  '每日 AI 资讯：行业动态、工具与论文',
   '每日 AI 资讯：行业动态、AI 工具、AI 新元素、论文与技巧的每日摘要。',
 );
 

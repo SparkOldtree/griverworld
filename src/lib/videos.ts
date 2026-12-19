@@ -71,3 +71,26 @@ export function getVideoBySlug(slug: string): Video | null {
     content,
   };
 }
+
+/** 相关视频：按共同标签数量排序（相同时按发布时间从新到旧），取前 limit 个 */
+export function getRelatedVideos(slug: string, limit = 5): Video[] {
+  const current = getVideoBySlug(slug);
+  const currentTags = new Set(current?.frontmatter.tags ?? []);
+
+  const related = getAllVideos()
+    .filter((video) => video.slug !== slug)
+    .map((video) => ({
+      video,
+      sharedTags: (video.frontmatter.tags ?? []).filter((tag) => currentTags.has(tag)).length,
+    }))
+    .sort(
+      (a, b) =>
+        b.sharedTags - a.sharedTags ||
+        new Date(b.video.frontmatter.date).getTime() -
+          new Date(a.video.frontmatter.date).getTime(),
+    )
+    .slice(0, limit)
+    .map((item) => item.video);
+
+  return related;
+}

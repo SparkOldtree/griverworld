@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/seo';
 
 const BLOG_METADATA = pageMetadata(
   '/blog',
-  '文章',
+  '原创文章：数据产品、AI 与商业分析',
   '老树之见（胡晨川）的原创文章：数据产品、AI、商业分析与职场的思考与观察。',
 );
 
