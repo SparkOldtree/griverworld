@@ -103,6 +103,14 @@ if (existsSync(briefPath)) {
   const bm = br.match(/^---\n([\s\S]*?)\n---\n/);
   briefFm = bm ? bm[1] : '';
   briefBody = (bm ? br.slice(bm[0].length) : br).trim();
+  // 2026-12-21 用户指示：简报里「此外还有 N 条大 V 观点、3 个 GitHub 项目、3 篇论文…」这类
+  // 内容盘点句会出现在微信草稿开头部分，予以取消。按行兜底剔除，避免模板惯性把它带回草稿；
+  // 简报源文件不动，仅微信版生效。
+  const briefLines = briefBody.split('\n').length;
+  briefBody = briefBody.split('\n')
+    .filter((l) => !/^\s*(此外还有|另外还有|另有).*(大\s*V|GitHub|论文|技巧)/.test(l))
+    .join('\n').trim();
+  if (briefBody.split('\n').length < briefLines) console.log('✂️  已裁掉简报中的内容盘点句（仅微信版）');
 } else {
   console.warn(`⚠️  没找到简报 ${briefPath}，降级为无导语版本`);
 }
