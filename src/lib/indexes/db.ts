@@ -64,7 +64,12 @@ export function getIndexDbInitError(): string | null {
   return initError;
 }
 
-/** 单次采集事务：清空该指数旧数据后批量写入近 3 年日线，并更新 latest */
+/**
+ * 单次采集事务：按主键 UPSERT 写入近 3 年日线，并从库中最新两根重算 latest。
+ * 说明：早期实现为 DELETE 该码全部旧数据后重写，若 CNBC 6M 历史 CDN 滞后，
+ * 昨日由实时兜底写入的当日记录会被删除，导致序列缺根、change_pct 用错基准放大。
+ * 改为 UPSERT 后历史记录只会被同日的真实收盘修正，不会被清空。
+ */
 export function upsertIndexSeries(
   code: string,
   rows: { trade_date: string; close: number }[],
@@ -74,26 +79,63 @@ export function upsertIndexSeries(
   if (!d) return { inserted: 0, latestTradeDate: null };
   try {
     d.exec('BEGIN');
-    d.prepare('DELETE FROM index_series WHERE code = ?').run(code);
     const ins = d.prepare(
-      'INSERT OR REPLACE INTO index_series (code, trade_date, close) VALUES (?, ?, ?)',
+      `INSERT INTO index_series (code, trade_date, close) VALUES (?, ?, ?)
+       ON CONFLICT (code, trade_date) DO UPDATE SET close = excluded.close`,
     );
     for (const r of rows) ins.run(code, r.trade_date, r.close);
+
+    // 以库中实际最新两根为准计算涨跌，避免历史滞后时 latest 回退或基准错位
+    const top = d
+      .prepare(
+        'SELECT trade_date, close FROM index_series WHERE code = ? ORDER BY trade_date DESC LIMIT 2',
+      )
+      .all(code) as { trade_date: string; close: number }[];
+    const lastRow = top[0] ?? { trade_date: latest.trade_date, close: latest.close };
+    const prevRow = top[1] ?? null;
+    const prevClose = prevRow ? prevRow.close : latest.prev_close;
+    const changePct =
+      prevClose != null && prevClose !== 0 && top.length >= 2
+        ? Number((((lastRow.close - prevClose) / prevClose) * 100).toFixed(2))
+        : latest.change_pct;
+
     d.prepare(
-      `INSERT OR REPLACE INTO index_latest (code, close, prev_close, change_pct, trade_date, updated_at)
-       VALUES (?, ?, ?, ?, ?, datetime('now'))`,
+      `INSERT INTO index_latest (code, close, prev_close, change_pct, trade_date, updated_at)
+       VALUES (?, ?, ?, ?, ?, datetime('now'))
+       ON CONFLICT (code) DO UPDATE SET
+         close = excluded.close,
+         prev_close = excluded.prev_close,
+         change_pct = excluded.change_pct,
+         trade_date = excluded.trade_date,
+         updated_at = datetime('now')
+       WHERE excluded.trade_date >= index_latest.trade_date`,
     ).run(
       code,
-      latest.close,
-      latest.prev_close,
-      latest.change_pct,
-      latest.trade_date,
+      lastRow.close,
+      prevClose,
+      changePct,
+      lastRow.trade_date,
     );
     d.exec('COMMIT');
-    return { inserted: rows.length, latestTradeDate: latest.trade_date };
+    return { inserted: rows.length, latestTradeDate: lastRow.trade_date };
   } catch (e) {
     try { d.exec('ROLLBACK'); } catch { /* noop */ }
     throw e;
+  }
+}
+
+/**
+ * 主动将 WAL 落盘。应用进程长期持有连接时会阻止自动 checkpoint，
+ * WAL 持续增长；此时若容器重启，未落盘的当日写入可能丢失。
+ * 采集脚本结束时调用一次即可（被读事务占用时静默跳过）。
+ */
+export function checkpointIndexDb(): void {
+  const d = getDb();
+  if (!d) return;
+  try {
+    d.exec('PRAGMA wal_checkpoint(TRUNCATE)');
+  } catch {
+    /* 读事务占用时忽略，下次采集再落盘 */
   }
 }
 

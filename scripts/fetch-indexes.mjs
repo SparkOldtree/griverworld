@@ -13,6 +13,7 @@ import {
   upsertIndexSeries,
   logIndexFetch,
   getIndexDbInitError,
+  checkpointIndexDb,
 } from '../src/lib/indexes/db.ts';
 
 const HISTORY_DAYS = 1095; // 近 3 年
@@ -214,6 +215,7 @@ async function main() {
     }
   }
 
+  checkpointIndexDb(); // 主动落盘，防止容器重启丢失当日写入
   console.log(`\n[indexes] 采集完成：成功 ${ok} / 失败 ${fail}（共 ${INDEX_META.length}）`);
   process.exit(fail > 0 ? 1 : 0);
 }

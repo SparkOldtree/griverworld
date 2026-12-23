@@ -12,6 +12,10 @@ services:
     container_name: griverworld-app
     restart: unless-stopped
     mem_limit: 768m
+    # 商务部数据中心域名在阿里云 DNS 无法解析（公网公共 DNS 均无该 A 记录），
+    # 固定 hosts 映射保证社融数据采集可达
+    extra_hosts:
+      - "data.mofcom.gov.cn:211.88.33.144"
     environment:
       - NODE_ENV=production
     env_file:
