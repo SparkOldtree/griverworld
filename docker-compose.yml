@@ -28,6 +28,8 @@ services:
       - ./content/videos:/app/content/videos
       # 资讯 Markdown 文件持久化
       - ./content/news:/app/content/news
+      # 时间轴数据文件持久化（AI产业演进时间轴，每日更新无需重建镜像）
+      - ./content/timeline:/app/content/timeline
       # 上传文件持久化
       - ./public/uploads:/app/public/uploads
     networks:
