@@ -27,7 +27,7 @@ export default function ActionPage() {
               AI产业演进时间轴
             </h2>
             <p className="mt-1 text-sm leading-6 text-zinc-200">
-              2025年1月以来中国与全球AI产业的重要事件，涵盖公司动态、关键人物、政府政策与经济社会影响，每个工作日上午10点更新。
+              2025年1月以来中国与全球AI产业的重要事件，涵盖公司动态、关键人物、政府政策与经济社会影响，每天上午10点更新。
             </p>
 
             <AITimeline events={timeline.events} updatedAt={timeline.updatedAt} />
