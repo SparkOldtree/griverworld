@@ -313,6 +313,12 @@
     {"date":"2026-12-22","side":"intl","category":"company","text":"Anthropic发布Claude Opus 5.6与Sonnet 5.6，编码能力反超旗舰","source":"/news/daily-news-2026-12-22"},
     {"date":"2026-12-22","side":"intl","category":"company","text":"OpenAI推出GPT-Ada，可从零设计64位RISC-V处理器核心","source":"/news/daily-news-2026-12-22"},
     {"date":"2026-12-22","side":"cn","category":"company","text":"月之暗面发布首个Flash模型Kimi K3.2 Flash","source":"/news/daily-news-2026-12-23"},
-    {"date":"2026-12-22","side":"cn","category":"company","text":"小鹏Robotaxi在广州面向公众开放运营","source":"/news/daily-news-2026-12-23"}
+    {"date":"2026-12-22","side":"cn","category":"company","text":"小鹏Robotaxi在广州面向公众开放运营","source":"/news/daily-news-2026-12-23"},
+    {"date":"2026-12-23","side":"cn","category":"company","text":"智谱开放754B旗舰GLM-5.4权重，采用Loop Transformer架构","source":"/news/daily-news-2026-12-24"},
+    {"date":"2026-12-23","side":"cn","category":"policy","text":"上海印发人工智能驱动创业实施意见，向一人公司发放词元补贴","source":"https://www.thepaper.cn/newsDetail_forward_34767538"},
+    {"date":"2026-12-23","side":"cn","category":"society","text":"CNNIC：我国生成式AI用户达7.11亿，普及率50.6%","source":"https://news.china.com.cn/2026-12/23/content_118825181.shtml"},
+    {"date":"2026-12-23","side":"intl","category":"people","text":"奥特曼提议美国设联邦AI监管机构，为最强模型设能力上限","source":"https://wallstreetcn.com/articles/3788790"},
+    {"date":"2026-12-23","side":"intl","category":"company","text":"特斯拉首次向私人客户交付Cybercab，售价29990美元","source":"https://www.nbd.com.cn/articles/2026-12-24/4686047.html"},
+    {"date":"2026-12-23","side":"intl","category":"policy","text":"日本2027财年为物理AI基础模型拨款8577亿日元","source":"https://www.unite.ai/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget"}
   ]
 }
