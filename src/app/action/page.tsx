@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/seo';
 import { getTimeline } from '@/lib/timeline';
 
 export const metadata: Metadata = {
-  ...pageMetadata('/action', '行动', 'AI产业演进时间轴：2025年1月以来中国与全球AI产业的重要事件。'),
+  ...pageMetadata('/action', '记录', 'AI产业演进时间轴：2025年1月以来中国与全球AI产业的重要事件。'),
 };
 
 // 时间轴数据文件（content/timeline/）通过 docker volume 实时挂载，

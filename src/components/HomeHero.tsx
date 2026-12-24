@@ -7,7 +7,7 @@ const NAV_BUTTONS = [
   { label: '资讯', href: '/news' },
   { label: '视频', href: '/videos' },
   { label: '文章', href: '/blog' },
-  { label: '行动', href: '/action' },
+  { label: '记录', href: '/action' },
   { label: '宏观', href: '/indicators' },
   { label: '市场', href: '/invest' },
   { label: '基础', href: '/basics' },

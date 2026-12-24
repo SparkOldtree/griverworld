@@ -9,7 +9,7 @@ const navLinks = [
   { href: '/news', label: '资讯' },
   { href: '/videos', label: '视频' },
   { href: '/blog', label: '文章' },
-  { href: '/action', label: '行动' },
+  { href: '/action', label: '记录' },
   { href: '/indicators', label: '宏观' },
   { href: '/invest', label: '市场' },
   { href: '/basics', label: '基础' },
