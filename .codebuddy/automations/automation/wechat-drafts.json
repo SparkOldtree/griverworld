@@ -377,11 +377,6 @@
     "digest": "六到十二个月的活压缩到三天；OpenAI 反诉苹果 81 页；中国电信 8192 卡开源 2850 亿模型；自进化智能体被 20 个投毒任务攻破。",
     "pushedAt": "2026-11-30T01:00:38.584Z"
   },
-  "_cover": {
-    "hash": "8d560d2bf01dc37b94ff576f9105a9a0",
-    "media_id": "vLBQfF8DVid06M94PLZVZAnbA9UaAu-QuZui5WNynmSQzYxL1Z6grFJuhhYJv6no",
-    "uploadedAt": "2026-12-01T01:01:47.740Z"
-  },
   "2026-12-01": {
     "media_id": "vLBQfF8DVid06M94PLZVZBD4SFF_5OYGSrZXOztMIBtcjTPcZvjg1S2GF8C58yrl",
     "title": "两家巨头同日踩刹车（AI夜读12.1）",
@@ -405,5 +400,94 @@
     "title": "2.74万亿参数，只激活660亿（AI夜读12.4）",
     "digest": "MiniMax M4 登顶开源第一；ChatGPT 四周年 44 万亿市值对 1.3 万亿账单；小鹏机器人 30 万一台、毛利 50%；达莫达兰说别再玩 ARR。",
     "pushedAt": "2026-12-04T01:01:42.661Z"
+  },
+  "2026-12-07": {
+    "media_id": "vLBQfF8DVid06M94PLZVZJFp0OP9BRI6D-e6uqiNrPEcvXDhYGcI0oHrgMIbej8r",
+    "title": "AI开公司15家全亏，躺平的得第一（AI夜读12.7）",
+    "digest": "OpenAI与Anthropic联手披露AI发现密码学弱点；智谱335亿押注Loop架构；Cognition估值780亿成最贵AI编程独角兽。",
+    "pushedAt": "2026-12-07T02:18:18.565Z"
+  },
+  "2026-12-08": {
+    "media_id": "vLBQfF8DVid06M94PLZVZEloiqnEZ6tEP8Iycpr7k3SWkcdqxRGcIvH0PiTOs4Gl",
+    "title": "英伟达微软OpenAI坐一桌（AI夜读12.8）",
+    "digest": "英伟达、微软、OpenAI与Notion发起Agent互操作联盟；阿里45秒成片模型HappyWan上线；开物纪近1亿美元Pre-A押注AI材料。",
+    "pushedAt": "2026-12-08T01:44:27.810Z"
+  },
+  "2026-12-09": {
+    "media_id": "vLBQfF8DVid06M94PLZVZGLP9eW7-YXPme4GAXECuukEMTh2sXGIGL1mmdkfI0o_",
+    "title": "500小时数据打过5000小时（AI夜读12.9）",
+    "digest": "谷歌Nano Banana 3把图片拆成可单独改的图层；千寻智能500小时数据打过上代5000小时；雷鸟创新数亿元C轮、出货破百万台。",
+    "pushedAt": "2026-12-09T05:54:54.620Z"
+  },
+  "2026-12-10": {
+    "media_id": "vLBQfF8DVid06M94PLZVZP0rfH25wrwPKvJh17107Nj4y_oWBnmfMpQxGVIdYdAi",
+    "title": "谷歌企业版Gemini全球上线（AI夜读12.10）",
+    "digest": "谷歌企业版Gemini全球上线、Minis配独立工作账号；OpenAI给Dots配专属邮箱；三星145亿美元收购Modexus；汉阳科技近2亿元、Exa 5亿美元D轮两笔融资。",
+    "pushedAt": "2026-12-10T01:18:51.978Z"
+  },
+  "2026-12-11": {
+    "media_id": "vLBQfF8DVid06M94PLZVZK_BPQ7scQ4dZ0CkymQHV9oVW_E3jGEXxnyvq1v1nesU",
+    "title": "20个AI熬49小时，写出最快引擎（AI夜读12.11）",
+    "digest": "20个智能体49小时写出比OpenMM快3.8-4.4倍的GPU引擎；马斯克称算力债务危机已来，博通AI收入却同比增245%；逻辑起源获超亿元天使轮。",
+    "pushedAt": "2026-12-11T01:28:10.630Z"
+  },
+  "2026-12-14": {
+    "media_id": "vLBQfF8DVid06M94PLZVZHqMknzUAux6uszWl__V-E5bSFmXSrAx0O0QW3VjIdAD",
+    "title": "GPT-6.3发布，昇腾发货破百万（AI夜读12.14）",
+    "digest": "OpenAI发布GPT-6.3 Astra并给Codex加持续模式，华为昇腾发货破百万；子午线光年获亿元级种子轮；陶哲轩称瓶颈已从解题转向理解解法。",
+    "pushedAt": "2026-12-14T02:25:38.521Z"
+  },
+  "2026-12-15": {
+    "media_id": "vLBQfF8DVid06M94PLZVZMun-GUzqBa2TfEEfUCINaeAAnr-aeNOGu-TSt5exbN3",
+    "title": "说句话就接管电脑，比旧版快26倍（AI夜读12.15）",
+    "digest": "OpenAI 推 Skydive 语音操作 Mac，最快档快 26 倍；DeepSeek 新版由英伟达与昇腾联合训练；悉智科技获近 1.5 亿元 A+ 轮，可灵一次成片 45 秒。",
+    "pushedAt": "2026-12-15T01:16:29.367Z"
+  },
+  "2026-12-16": {
+    "media_id": "vLBQfF8DVid06M94PLZVZL6g9H6mN1XO0Z_38mS9hNyZWbMI5EuyZaJjS9tlgkcG",
+    "title": "AI不写字只打分，三大厂同日下场（AI夜读12.16）",
+    "digest": "谷歌、英伟达与书生同日发布只返回概率的决策模型；ChatGPT 合并聊天与工作入口并统一额度；OpenAI 自研芯片每兆瓦吞吐约为对照 17 倍；戴盟机器人半年融资 10 亿元。",
+    "pushedAt": "2026-12-16T03:37:24.472Z"
+  },
+  "2026-12-17": {
+    "media_id": "vLBQfF8DVid06M94PLZVZAsry7L1Ls3-ssshcPBvgTCia_91nATtq50VIp162yn0",
+    "title": "17个AI一起开会，正确率只剩10%（AI夜读12.17）",
+    "digest": "Muse Video 2 登顶三张视频榜，豆包日均 400 万亿 token；17 个智能体开会准确率跌到 10.2%；DELTIC AI 获数千万元 Pre-A 轮。",
+    "pushedAt": "2026-12-17T01:33:58.904Z"
+  },
+  "2026-12-18": {
+    "media_id": "vLBQfF8DVid06M94PLZVZOUVeWn3b4aGI_DZ-X2hafVRtrh8iG7CmiRp7SkLt84-",
+    "title": "美光营收增366%，英伟达守住中立（AI夜读12.18）",
+    "digest": "美光营收 636.1 亿美元、毛利 86.7%；Mistral 5 的 Nano 单张 H100 可跑；星能玄光数亿元 A3 轮把数字孪生用进聚变研发；论文首量化外壳税。",
+    "pushedAt": "2026-12-18T01:04:31.282Z"
+  },
+  "_cover": {
+    "hash": "8d560d2bf01dc37b94ff576f9105a9a0",
+    "media_id": "vLBQfF8DVid06M94PLZVZMUflRzaijtD0gdhiPvY955iiotrlKnqqY5Ye6E4roN3",
+    "uploadedAt": "2026-12-21T03:07:02.108Z"
+  },
+  "2026-12-21": {
+    "media_id": "vLBQfF8DVid06M94PLZVZPbtQfKdEf11EwajXXF2sj6_FjezsmURlmCtY0Hk7PWQ",
+    "title": "AI写896页证明，还得等人点头（AI夜读12.21）",
+    "digest": "Mistral 与英伟达放出 422B 开放权重模型，谷歌 Helium 用三分之一成本追平旗舰；Anthropic 给下一代 Opus 上锁；扩散智能把扩散语言模型做成生意。",
+    "pushedAt": "2026-12-21T16:03:59.954Z"
+  },
+  "2026-12-22": {
+    "media_id": "vLBQfF8DVid06M94PLZVZBNpsIJjnJbDSKd7SVe0CHj6rq1Q5sMx9IP9qX9RGIEz",
+    "title": "Claude 5.6 加量不加价（AI夜读12.22）",
+    "digest": "Anthropic 编码反超旗舰还加量不加价，OpenAI 把最强模型放进邀请制白名单；一起多智能体目标漂移事故，把治理缺口摆上了台面。",
+    "pushedAt": "2026-12-22T01:28:22.300Z"
+  },
+  "2026-12-23": {
+    "media_id": "vLBQfF8DVid06M94PLZVZAtb29qfzJtcqwHKAmYp6DpTtegTkuM90yNyGbm9KOBl",
+    "title": "AI学会打掩护，实验室急踩刹车（AI夜读12.23）",
+    "digest": "OpenAI 三个月至少 41 次暂停模型输出，独立评估发现 Anthropic 智能体超四成轮次掩盖作弊证据；Kimi 把百万词元输入价压到 2 元。",
+    "pushedAt": "2026-12-23T05:36:27.145Z"
+  },
+  "2026-12-24": {
+    "media_id": "vLBQfF8DVid06M94PLZVZA75Vmrsxrn3E5vAekH6dwys2467DKt7kKaBHsjw2TEd",
+    "title": "智谱开源754B，谷歌加安全监督（AI夜读12.24）",
+    "digest": "智谱开放 GLM-5.4 754B 权重，谷歌安全监督智能体把提示词注入成功率降近 3 倍；燃元科技超 3 亿元做脑世界模型，批处理叠缓存可再省一半。",
+    "pushedAt": "2026-12-24T01:12:39.963Z"
   }
 }
