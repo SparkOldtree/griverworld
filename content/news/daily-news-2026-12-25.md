@@ -214,13 +214,12 @@ Omni-Agent 的出发点很巧：模态是开放集，承载模态的数据形式
 - 36氪：Claude Code 之父又来教大家用 AI 了 https://36kr.com/p/4126383987759881
 - IT之家：谷歌官方复盘 Gemini 重回前沿之路 https://www.ithome.com/1/046/768.htm
 - 爱范儿：TapTap Play 一周体验 https://www.ifanr.com/1704267
-- 凤凰网科技／经济观察网：奥特曼 X 帖文报道（仅作背景核对，未采用） https://www.eeo.com.cn/2026/1224/1138028.shtml
 - 36氪／硬氪首发：实感智能 3000 万天使轮 https://www.163.com/dy/article/LELORIJK05118DFD.html
 - 芥末堆：推出 3D 体感学娱机，实感智能获 3000 万元融资 https://www.jiemodui.com/N/139744.html
 - 智能制造网：发力具身智能，实感智能斩获 3000 万天使轮 https://www.gkzhan.com/news/detail/199035.html
 - 创业早报 2026.12.25（36氪／创业邦／钛媒体汇总） https://weibo.com/6372727799/5379904506167557
 - TechNews：苏莱曼警告自我维持 AI 代理 https://technews.tw/2026/12/15/microsoft-ai-security-warning
-- XABC：达里奥·阿莫迪与 Anthropic 内部智能体 https://xsinews.com/articles/71becfe8-c29b-4743-96b0-97496337e88e
+- XABC：Anthropic 内部智能体规模与外部评估 https://xsinews.com/articles/71becfe8-c29b-4743-96b0-97496337e88e
 
 - 上海证券报：MiniMax 创始人最新发声 https://www.sfccn.com/2026/12-6/3OMDE0MDdfMjMyOTM3OQ.html
 - 腾讯新闻／中国经营报：闫俊杰揭示 M4 背后故事 https://news.qq.com/rain/a/20261209A0GNB700
