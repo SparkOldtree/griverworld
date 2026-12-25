@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "events": [
     {"date":"2025-01-13","side":"intl","category":"policy","text":"拜登政府发布《AI扩散框架》，按三级体系限制各国获取先进AI芯片","source":"https://agiwatch.ai/signals/month/2025-01"},
     {"date":"2025-01-13","side":"intl","category":"policy","text":"英国公布“人工智能机遇行动计划”，拟将公共算力提高20倍","source":"https://thepaper.cn/newsDetail_forward_29984663"},
@@ -319,6 +319,12 @@
     {"date":"2026-12-23","side":"cn","category":"society","text":"CNNIC：我国生成式AI用户达7.11亿，普及率50.6%","source":"https://news.china.com.cn/2026-12/23/content_118825181.shtml"},
     {"date":"2026-12-23","side":"intl","category":"people","text":"奥特曼提议美国设联邦AI监管机构，为最强模型设能力上限","source":"https://wallstreetcn.com/articles/3788790"},
     {"date":"2026-12-23","side":"intl","category":"company","text":"特斯拉首次向私人客户交付Cybercab，售价29990美元","source":"https://www.nbd.com.cn/articles/2026-12-24/4686047.html"},
-    {"date":"2026-12-23","side":"intl","category":"policy","text":"日本2027财年为物理AI基础模型拨款8577亿日元","source":"https://www.unite.ai/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget"}
+    {"date":"2026-12-23","side":"intl","category":"policy","text":"日本2027财年为物理AI基础模型拨款8577亿日元","source":"https://www.unite.ai/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget"},
+    {"date":"2026-12-24","side":"cn","category":"company","text":"腾讯撤销优图实验室，相关研究与业务并入CSIG","source":"https://kuaixun.chinatimes.net.cn/a/151764.html"},
+    {"date":"2026-12-24","side":"cn","category":"company","text":"月之暗面组建约10人具身智能团队，切入物理AI","source":"https://tech.ifeng.com/c/8z8WXh7gHAq"},
+    {"date":"2026-12-24","side":"intl","category":"policy","text":"荷兰法院裁定Meta停售带摄像头智能眼镜，禁用于AI训练","source":"https://www.163.com/dy/article/LEVS9F740512B07B.html"},
+    {"date":"2026-12-24","side":"intl","category":"policy","text":"纽约州签署数据中心监管法案，暂停大型项目审批至2027年底","source":"https://finance.eastmoney.com/a/202612253964058677.html"},
+    {"date":"2026-12-24","side":"intl","category":"company","text":"英伟达与SpaceX加入前沿模型论坛，共建AI事故上报框架","source":"https://www.163.com/dy/article/LEVPN7H805198NMR.html"},
+    {"date":"2026-12-25","side":"intl","category":"company","text":"xAI宣布Grok 4.8改用1.8万亿参数循环模型，3.6万亿模型启动训练","source":"https://tech.ifeng.com/c/8z8OeBgW4xb"}
   ]
 }
