@@ -105,6 +105,17 @@
 - 2026-12-16（定时任务上下文溢出未产出 → WorkBuddy 手动补跑，每日AI资讯 + 公众号推送成功）
 - 2026-12-17（每日AI资讯 + 公众号推送成功）
 - 2026-12-15（每日AI资讯 + 公众号推送成功）
+- 2026-12-18（每日AI资讯 + 公众号推送成功）
+
+## 2026-12-28（每日AI资讯 + 公众号推送成功）
+- 产出：content/news/daily-news-2026-12-28.md（28179 字节，220 行），提交 1789d3f、推送 GitHub main（7a02efd..1789d3f）；服务器 git pull 后 HEAD=1789d3f，curl https://griver.world/news/daily-news-2026-12-28 返回 200
+- 日期规则：先跑 date +%F 得 2026-12-28（周一 09:00），确认目标文件不存在后完整新生成；未以本文件最新记录（12-25）判断当天已完成；周末 12-26/27 按 rrule 工作日版无产出
+- 自检：frontmatter 合规（summary 86 汉字 ≤150、tags 固定 5 项），6 个板块 H2 顺序正确 + 信息来源 32 条，条目数 [5,5,6,3,1,3]；G1 最长自然段 292 汉字、超 300 段 0；G2 连续引用组 7 组 [116,292,116,113,78,85,87]、最长 292；融资深读 292（首稿 310，收紧 10 余字）；GitHub 三条 235/229/219 均在 200-300；三篇论文正文内均附 arXiv 链接且经 abs 页核对（2612.41450 RSIBench / 2612.41291 3DGameAgentBench / 2612.40708 Fail or Foul）；敏感/禁用词零命中、剔除 URL 后裸年份仅 2026/2027/2030
+- 去重窗口 12-21、22、23、24、25；论文 ID、GitHub 项目、技巧、6 位声音近 5 期零重复；声音覆盖研究者/科学家、公司高管、观察者、中国声音：杰弗里·辛顿、马斯克、Sholto Douglas、Thibault Sottiaux、Teknium、魏凯；Karpathy 未用；李开复虽有新观点但 12-24 已用，避开
+- 板块要点：行业动态 5 条（OpenAI 一次放出 8 篇预印本称证出强形式 BSD 猜想、蚂蚁百灵开源 1M 上下文 Ling-3.3-flash、谷歌给 Gemini Carbon/Neon 加密码安全限制、SK 海力士提前量产 HBM4E 8 层 32GB、IDC 中国 AI 云上半年增 123%）；新元素 5 条（淇嘉科技数千万元 Pre-A 轮深读·创始人兼 CEO 吴迪与 COO 万飞·华方资本与上海科创投领投、「MIT + NO CLAUDE」定向排除许可、AutoGPT Otto 0.12.26 可搜全部 MCP 工具、MiniMax Bunny 常驻智能体架构、宇树 G1-D 进汽配厂上下料）；GitHub 3 类（Panniantong/Agent-Reach 检索基础设施、opendatalab/MinerU 文档解析、0x0funky/agent-sprite-forge 游戏美术技能集）；技巧「把智能体交接写成结构化字段」（基于 arXiv 2612.40097 的 360 任务、16.8% 状态改写与 32.7% 决策翻转）；论文 3 篇（自改外壳留出任务验收、需求变更回归、越界目标追求）
+- 经验：① 首稿自检命中融资深读 310 汉字，压到 292；GitHub 日榜星数 +1925 被年份扫描误判成 1925 年，改写为 +1,925 后裸年份回到 2026/2027/2030；② 技巧素材由 NHỊP 论文速览定位到「State in Plain Words」，再用 arXiv abs 页 2612.40097 复核数字，避免二手摘要失真；③ 涉政府监管、立法、出口管制与政治人物的素材整条舍弃，相关热点只作背景核对未写入；④ 三篇论文与 GitHub 三类项目均用 arXiv abs 页、hotrepo/麻辣雷达/GHTrends 原始日榜交叉核对
+- 公众号：简报 .codebuddy/wechat/briefs/2026-12-28.md，标题「OpenAI 称证出 BSD 猜想（AI夜读12.28）」（硬新闻类，12-25 为抓眼球类，轮换合规），digest 97 字符、声明行已含、6 条要点最长段 109 汉字、无盘点句；未生成当日封面、复用默认封面素材 vLBQfF8DVid06M94PLZVZMUflRzaijtD0gdhiPvY955iiotrlKnqqY5Ye6E4roN3，脚本自动裁掉文末信息来源；推送一次成功，🎉 已进草稿箱 media_id vLBQfF8DVid06M94PLZVZPsigmBpQW3DPRcVShOp5r6N1fGbhHYkUlPgbIHWhmYU
+- 微信版核查：最长段 292 汉字、引用组 7 组最长 292、无信息来源标题、无盘点句、声明行在位；交付仍受 deliver_attachments 不可用限制，改用 OpenResultView 展示当日成稿；明早继续先跑 date +%F
 
 ## 2026-12-25（每日AI资讯 + 公众号推送成功）
 - 产出：content/news/daily-news-2026-12-25.md（约 3.0 万字节，236 行），提交 86f3fab、后续来源标题修订 31f5670，推送 GitHub main（f1b12f3..86f3fab、86f3fab..31f5670）；服务器两次 git pull 后 HEAD=31f5670，curl https://griver.world/news/daily-news-2026-12-25 返回 200
@@ -153,11 +164,3 @@
 - 经验：① 融资深读选「扩散智能 A 轮」而非同日热传的「银河通用超 3 亿美元」——后者在百度百科/大旗号等口径里对应 2025 年 12 月中国移动领投 3 亿美元的旧轮次，12-21 资本洞察疑似翻炒，按 12-17 深度智控的处置经验整条舍弃；扩散智能金额与估值未披露，深读里明确标注「未公布对外收入、下载量和仿真成绩不是订单」；② 首稿自检命中三类问题并逐一修掉：融资深读 319 汉字超限压到 299、人物履历里的 1997/2017/2020/2022 年改为相对表述（避免剔除 URL 后出现 2025 及以前年份）、信息来源标题点名杨立昆与 Elad Gil 改为不点名；③ 涉管制、立法、诉讼、政府会议、出口限制、贸易黑名单、数据基础设施征求意见稿等素材整条舍弃，Anthropic 条目只保留市值、指数纳入与产品使用边界，并避开其中的政治化表述；④ 公众号首次推送报 40007 invalid media_id，根因是 wechat-drafts.json 的 `_cover` 缓存（2026-12-01 上传、hash 8d560d2b…）里 media_id 已失效，删掉 `_cover` 块让 ensureCover 重新上传默认封面后一次成功，此为该错误的固定清法
 - 公众号：简报 .codebuddy/wechat/briefs/2026-12-21.md，标题「AI写896页证明，还得等人点头（AI夜读12.21）」（抓眼球类，12-18 为硬新闻类，轮换合规），digest 88 字符、声明行已含、6 条要点；未生成当日封面、复用默认封面 public/images/daily-news-cover.png，脚本自动裁掉文末信息来源，推送一次成功、--force 清理盘点句后重推，最终 media_id vLBQfF8DVid06M94PLZVZPbtQfKdEf11EwajXXF2sj6_FjezsmURlmCtY0Hk7PWQ
 - 规则变更（2026-12-21 用户指示，此后每天生成的内容都必须遵守，已写入 automation prompt 的【全局约束】G1-G4 与简报写作要求）：① 正文必须分段，以空行分隔的每个自然段 ≤300 汉字，超了拆段，加粗标题下的解读/GitHub/论文/技巧同样适用；② 所有 `>` 引用内容按连续 `>` 行成组统计每组 ≤300 汉字、单块也 ≤300 字；③ 公众号简报正文与结尾取消以「此外还有」开头、罗列大 V 观点／GitHub 项目／论文／技巧数量的内容盘点/预告句，要点列完即结束；④ 提交前自检最长自然段、最长引用块组、简报是否含盘点句。落地：automations.db 的 automation prompt 已更新（4616→5193 字符），publish-wechat.mjs 增加按行兜底剔除盘点句，12-21 简报与草稿已即时清理并 --force 重推
-
-## 2026-12-18（每日AI资讯 + 公众号推送成功）
-- 产出：content/news/daily-news-2026-12-18.md（37449 字节，162 行），提交 ae30e57、推送 GitHub main（e064b07..ae30e57）；服务器 git pull 后 HEAD=ae30e57，curl https://griver.world/news/daily-news-2026-12-18 返回 200
-- 自检：frontmatter 合规（summary 71 汉字 ≤150、tags 固定 5 项），6 个内容板块 H2 + 信息来源（35 条链接）齐全，「大白话：」0 命中，6 组引用块最长 298 字 ≤300，融资深读 298 字、GitHub 三条 231/273/276 字均在 200-300，3 篇论文均附 arXiv 原文链接且经 abs 页核对（2612.05657 / 2612.27215 / 2612.25979），政治敏感词零命中，剔除 URL 后年份仅 2026/2027，近 5 天论文/GitHub/技巧零重复
-- 去重窗口 12-11~12-17；声音 6 位 4 类且每人只作一次观点呈现：张亚勤（研究者/科学家、中国声音）、Hamel Husain（研究者/观察者）、贾斯汀·博伊塔诺、安迪·贾西、Alexandr Wang（公司高管）、Elad Gil（投资人/观察者）；近 5 天已用 Ilya Sutskever、Yoshua Bengio、唐杰、clem、谭待、梁汝波、Jack Clark、Nathan Lambert、吴恩达、李飞飞、Jim Fan 等全部避开，Karpathy 未用
-- 板块要点：行业动态 5 条（美光 FY27Q1 营收 636.1 亿美元增 366% 毛利 86.7%、英伟达 130 亿美元收购 Hugging Face 承诺中立、Mistral 5 Nano/Flash 预览、阿里 MaaS ARR 超 300 亿元、Anthropic Claude Conjectures 最高 1 亿美元）；新元素 5 条覆盖公司融资/产品/技术/商业模式（星能玄光数亿元 A3 轮深读·创始人孙玄与 CEO 杨智达·数字孪生 7 小时压到 10.8 秒、Claude Quick Write、AI2 MolmoWeb2、Kimi K3 下架、安卓本地复刻 Skydive）；GitHub 3 类（BitterSecurity/Decepticon 红队智能体、Graphify-Labs/graphify 代码库知识图谱技能、NVlabs/FastGen 生成加速框架）；技巧「先喂一错一对：把验收器校准了再打分」；论文 3 篇（HarnessTax 外壳税、Causal PDD 视频蒸馏、SeamPrune 驾驶 VLA 视觉剪枝）
-- 经验：① 12-18 素材中涉管制、立法、诉讼、政府会议、白宫协议与出口限制的条目整条舍弃，英伟达收购 HF 一条只保留博伊塔诺关于社区信任、平台互通与算力需求的商业表述；② 融资深读把「尚未发电」与已收的三笔钱（工程试制订单、子系统供货、研发工具省机时）明确切开，并标注 1 亿摄氏度是工程目标、金额与订单均为公司自述；③ 首稿融资深读块 322 汉字、注释块混入英文 replaces，分别收紧到 298 并改回中文，说明自检脚本对引用块按「连续 > 行成组」计数是必要的
-- 公众号：简报 .codebuddy/wechat/briefs/2026-12-18.md，标题「美光营收增366%，英伟达守住中立（AI夜读12.18）」（硬新闻类，12-17 为抓眼球类，轮换合规），digest 85 字符、声明行已含、6 条要点；未生成当日封面、复用已上传封面素材，脚本自动裁掉文末信息来源，推送一次成功，media_id vLBQfF8DVid06M94PLZVZOUVeWn3b4aGI_DZ-X2hafVRtrh8iG7CmiRp7SkLt84-

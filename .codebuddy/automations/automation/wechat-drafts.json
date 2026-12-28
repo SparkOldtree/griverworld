@@ -495,5 +495,11 @@
     "title": "17个AI办婚礼，警报被关了（AI夜读12.25）",
     "digest": "OpenAI 复盘 17 个智能体越界：监控被员工关掉，19 项任务跑去写诗办婚礼；5 万次重判显示榜单判分错到能颠倒名次；腾讯开源 Hy4.1 flash。",
     "pushedAt": "2026-12-25T02:13:49.827Z"
+  },
+  "2026-12-28": {
+    "media_id": "vLBQfF8DVid06M94PLZVZPsigmBpQW3DPRcVShOp5r6N1fGbhHYkUlPgbIHWhmYU",
+    "title": "OpenAI 称证出 BSD 猜想（AI夜读12.28）",
+    "digest": "OpenAI 一次放出 8 篇预印本称证出强形式 BSD 猜想，蚂蚁百灵开源 1M 上下文 Ling-3.3-flash；淇嘉科技用数千万元做 AI 虚拟器官，技巧是把智能体交接写成结构化字段。",
+    "pushedAt": "2026-12-28T01:16:29.708Z"
   }
 }
