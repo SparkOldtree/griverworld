@@ -501,5 +501,11 @@
     "title": "OpenAI 称证出 BSD 猜想（AI夜读12.28）",
     "digest": "OpenAI 一次放出 8 篇预印本称证出强形式 BSD 猜想，蚂蚁百灵开源 1M 上下文 Ling-3.3-flash；淇嘉科技用数千万元做 AI 虚拟器官，技巧是把智能体交接写成结构化字段。",
     "pushedAt": "2026-12-28T01:16:29.708Z"
+  },
+  "2026-12-29": {
+    "media_id": "vLBQfF8DVid06M94PLZVZIEr3X76fLXx8DkmGx6-nLzQ3uQNVvRfPb4vutvJ7TcS",
+    "title": "电表知道你几点出门（AI夜读12.29）",
+    "digest": "蚂蚁灵波 60 亿元 A 轮做机器人通用大脑；腾讯 Hypa 用五个接口让编程智能体开机器人，仿真成功率 34%→64.7%；论文发现零分答案也能泄漏隐私。",
+    "pushedAt": "2026-12-29T02:23:11.941Z"
   }
 }
