@@ -5,6 +5,7 @@ import matter from 'gray-matter';
 export interface ArticleFrontmatter {
   title: string;
   date: string;
+  author?: string;
   tags?: string[];
   category?: string;
   summary?: string;
