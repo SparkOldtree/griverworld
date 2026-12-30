@@ -507,5 +507,11 @@
     "title": "电表知道你几点出门（AI夜读12.29）",
     "digest": "蚂蚁灵波 60 亿元 A 轮做机器人通用大脑；腾讯 Hypa 用五个接口让编程智能体开机器人，仿真成功率 34%→64.7%；论文发现零分答案也能泄漏隐私。",
     "pushedAt": "2026-12-29T02:23:11.941Z"
+  },
+  "2026-12-30": {
+    "media_id": "vLBQfF8DVid06M94PLZVZDmS1mvI8fjKVhFa2FAhpNoQUzZwNafvHLuSEygdIUlQ",
+    "title": "谷歌Gemini 4代码被盗（AI夜读12.30）",
+    "digest": "谷歌确认两款 Gemini 4 代码被盗，TPU 外供且 Meta 租下大笔算力；千诀科技数亿元 B1 轮做跨本体机器人大脑；技巧是让不同目标的第二个模型只做验收。",
+    "pushedAt": "2026-12-30T01:42:19.950Z"
   }
 }

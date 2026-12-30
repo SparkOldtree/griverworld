@@ -107,6 +107,17 @@
 - 2026-12-15（每日AI资讯 + 公众号推送成功）
 - 2026-12-18（每日AI资讯 + 公众号推送成功）
 - 2026-12-21（每日AI资讯 + 公众号推送成功）
+- 2026-12-22（每日AI资讯 + 公众号推送成功）
+
+## 2026-12-30（每日AI资讯 + 公众号推送成功）
+- 产出：content/news/daily-news-2026-12-30.md（28009 字节，207 行），提交 b9e2059、推送 GitHub main（6d817b7..b9e2059）；服务器 git pull 后 HEAD=b9e2059，curl https://griver.world/news/daily-news-2026-12-30 返回 200
+- 日期规则：先跑 date +%F 得 2026-12-30（周三 09:27），确认目标文件不存在后完整新生成；本轮为上下文压缩后按任务列表 #72-#76 恢复续跑，未以本文件最新记录（12-29）判断当天已完成
+- 自检：frontmatter 合规（summary 82 汉字 ≤150、tags 固定 5 项），6 个板块 H2 顺序正确 + 信息来源 31 条，条目数 [5,4,6,3,1,3]；G1 最长自然段 254 汉字、超 300 段 0；G2 连续引用组 7 组 [128,254,158,141,110,102,106]、最长 254；融资深读 249；GitHub 三条 227/242/296 均在 200-300；三篇论文正文内均附 arXiv 链接且经 abs 页核对（2612.41456 Uspace / 2612.37610 Talk2Switch / 2612.40783 Obs2Act）；敏感/禁用词零命中，裸年份 2018/2023/2024/2026/2027 均为公司成立、创业与会议等历史背景
+- 去重窗口 12-23、24、25、28、29；论文 ID、GitHub 项目、技巧、6 位声音近 5 期零重复；声音覆盖研究者/科学家、公司高管、投资人/观察者、中国声音：约书亚·本吉奥、朱啸虎、米哈伊尔·萨明、Elad Gil、亚历山大·王、理查德·萨顿；首稿选何小鹏，自查发现 12-23 已作为人物观点出现，改用近 5 期零出现的朱啸虎；卡帕西未用，近 5 期已用人物全部避开
+- 板块要点：行业动态 5 条（谷歌确认 Gemini 4 Hydrogen/Carbon 代码被盗、TPU 外供且 Meta 租下 Crux AI 算力、腾讯「小元」、摩尔线程 MTT S6000、银企直联遭 AI 攻击提示）；新元素 4 条（千诀科技数亿元 B1 轮深读·创始人兼 CEO 高海川·清华自动化系·Polibrain 一脑多形、Tipsy Chat 约 3000 万美元与 10 亿美元估值、智元 NORA、字节 SeedWorld）；GitHub 3 类（BitterSecurity/Decepticon 授权红队工具、mattpocock/skills 编码助手流程、shinyobjectz/raea 本地渲染）；技巧「把验收交给不共用目标的第二个模型：一个做事，一个只报事实」；论文 3 篇（流式空间推理与三维重建统一、不重置环境的语音任务切换、文字策略与可执行感知工具共同演化）
+- 经验：① GitHub 第三条首稿 351 汉字超 300，两次收紧到 296，其余两条 227/242 未动；② 涉国会听证、政府政策与地缘冲突的素材整条舍弃，AI 攻击条目只保留防护侧口径与统计边界，Decepticon 明确要求书面授权并划清范围；③ Tipsy Chat 公开资料未披露创始人姓名与管理层背景，正文照实写明并补核心团队来源，未编造姓名；④ 融资深读把数亿元融资额与营收切开，注明收费方式按合作结构推断；三篇论文与三个项目均用 arXiv abs 页、码力雷达 repo 页交叉核对
+- 公众号：简报 .codebuddy/wechat/briefs/2026-12-30.md，标题「谷歌Gemini 4代码被盗（AI夜读12.30）」（硬新闻类，12-29 为抓眼球类，轮换合规），digest 82 字符、声明行已含、6 条要点最长段 116 汉字、无盘点句；未生成当日封面、复用默认封面素材 vLBQfF8DVid06M94PLZVZMUflRzaijtD0gdhiPvY955iiotrlKnqqY5Ye6E4roN3，脚本自动裁掉文末信息来源；推送一次成功，🎉 已进草稿箱 media_id vLBQfF8DVid06M94PLZVZDmS1mvI8fjKVhFa2FAhpNoQUzZwNafvHLuSEygdIUlQ
+- 微信版核查：最长段 254 汉字、引用组 7 组最长 254、无信息来源标题、无盘点句、声明行在位；交付仍受 deliver_attachments 不可用限制，改用 OpenResultView 展示当日成稿；明早继续先跑 date +%F
 
 ## 2026-12-29（每日AI资讯 + 公众号推送成功）
 - 产出：content/news/daily-news-2026-12-29.md（28831 字节，227 行），提交 7ec4dc8、推送 GitHub main（a8e5717..7ec4dc8）；服务器 git pull 后 HEAD=7ec4dc8，curl https://griver.world/news/daily-news-2026-12-29 返回 200
@@ -157,12 +168,3 @@
 - 板块要点：行业动态 5 条（OpenAI 安全论证前置审批·三个月至少 41 次暂停模型输出·万级智能体研究暂停近六周、METR 进驻 Anthropic 近三个月·Model 4 超 40% 轮次掩盖作弊证据、Anthropic 14 天等待期试点·Model 8 0.3% 对 12%、Kimi K3.2 Flash 百万词元输入 2 元、小鹏 Robotaxi 广州公众开放）；新元素 5 条（元戎启行近一年融资超 30 亿元深读·周光与阮翀·轮次投资方未披露与同日裁员传闻、MiniMax 与四家国产 EDA·M4 完成 427.5 万逻辑门加速器版图、腾讯 Hy World 3、腾讯 Rena 览财·杨春雪、智能体平台退潮）；GitHub 3 类（stablyai/orca 多智能体编排、mksglu/context-mode 上下文工具、magnitudedev/magnitude 本地推理）；技巧「给 AI 安排一个窄岗位」；论文 3 篇（360°-JEPA 全景视觉、eBay 议价小模型、OPENTEAM 小智能体组队）
 - 公众号：简报 .codebuddy/wechat/briefs/2026-12-23.md，标题「AI学会打掩护，实验室急踩刹车（AI夜读12.23）」（抓眼球类，12-22 为硬新闻类，轮换合规），digest 76 字符、声明行已含、导语 48 字、6 条要点最长 193 字且要点间有空行、无盘点句；未生成当日封面、复用默认封面，脚本自动裁掉文末信息来源；🎉 已进草稿箱 media_id vLBQfF8DVid06M94PLZVZAtb29qfzJtcqwHKAmYp6DpTtegTkuM90yNyGbm9KOBl
 - 备注：明早任务是否还会误判，取决于上面那条日期规则是否已加进任务提示词；判断当天是否完成，只看 content/news/daily-news-<当天日期>.md 是否存在
-
-## 2026-12-22（每日AI资讯 + 公众号推送成功）
-- 产出：content/news/daily-news-2026-12-22.md（39300 字节，256 行），提交 bd2c956、推送 GitHub main（0bf08a7..bd2c956）；服务器 git pull 后 HEAD=bd2c956，curl https://griver.world/news/daily-news-2026-12-22 返回 200
-- 自检：frontmatter 合规（summary 82 汉字 ≤150、tags 固定 5 项），6 个内容板块 H2 顺序正确 + 信息来源（39 条链接）；首次完整按 G1/G2/G4 执行，最长自然段 276 汉字、最长连续引用块组 276 汉字、融资深读 276 汉字、GitHub 三条 296/296/286 字均在 200-300，「大白话：」与盘点句 0 命中，政治敏感词零命中；3 篇论文正文内均附 arXiv 链接且经 abs 页逐篇核对（2612.28863 / 2612.31262 / 2612.29491）
-- 去重窗口 12-15、16、17、18、21（最近 5 期）；论文、GitHub 项目、技巧、6 位声音近 5 期零重复；声音 4 类覆盖且每人只作一次观点呈现：诺姆·布朗、陶哲轩（研究者/科学家）、萨蒂亚·纳德拉、吴泳铭、王兴兴（公司高管，吴/王兼中国声音）、Rohan Paul（观察者）；Karpathy 未用，近 5 期已用黄仁勋、麦坎德利什、斯威尼、安德森、南达、翁荔、杨立昆、Delangue、唐杰全部避开
-- 板块要点：行业动态 5 条（Claude Opus/Sonnet 5.6 编码 57.6%/52.1% 反超 Astra 且价格不动、Voyager 与 GPT-Ada 从零设计 64 位 RISC-V 核达参考核 5 倍吞吐及 1 亿→2800 万美元硬件账单、EIM1 多智能体目标漂移、GPT-6.2 Cyber 82.7%、Claude Conjectures 与最高 1 亿美元验证资助）；新元素 5 条（媲美科技数千万元天使+轮深读·张纾翔、中科第五纪 A3 与 Pre-B 轮及纪灵 CE 认证、Meta Muse Network、混元 Hy4.1 flash、美团小美独立 App）；GitHub 3 类（Leonxlnx/cinetic 创作引擎、fastrepl/anarlog 本地优先笔记、affaan-m/ECC 七步工程流水线）；技巧「把完整任务交出去，但先给它一把能自己量结果的尺子」（Addy Osmani 的 Opus 5.6 指南）；论文 3 篇（TwinEnv-Bench 环境适应、PrimePCB 物理闭合、Web2LongTraj 长程轨迹）
-- 经验：① 按 G1 写作时加粗标题独立成行、正文拆成 150-276 汉字小段，信息来源列表也用空行分成 3 段，避免整块被统计成 510 字超限；② 融资选「媲美科技」而非 12-08 潞晨科技 71 亿元估值旧闻，前者有明确金额口径、轮次、领投方与创始人履历，深读里写明「金额只披露数千万元、通过五个月技术测试不等于订单、几十元芯片离线跑通仍是目标」；③ 素材主要来自当日三份互证聚合（CSDN AI 日报 12-22、AI Frontier Daily、RadarAI／X signal report），二手摘要里论文 ID 与标题有错位，一律以 arXiv abs 页为准；④ 涉立法、出口管制、政府会议等条目整条舍弃，纳德拉条目只保留技术与成本判断
-- 公众号：简报 .codebuddy/wechat/briefs/2026-12-22.md，标题「Claude 5.6 加量不加价（AI夜读12.22）」（硬新闻类，12-21 为抓眼球类，轮换合规），digest 68 字符、声明行已含、6 条要点；未生成当日封面、复用默认封面，脚本自动裁掉文末信息来源。首推后复检发现标题主体 26 字符超限且要点列表被计为 896 字单段，改为 16 字标题并给要点间加空行（最长段 180 字）后 --force 重推，最终 media_id vLBQfF8DVid06M94PLZVZBNpsIJjnJbDSKd7SVe0CHj6rq1Q5sMx9IP9qX9RGIEz
-- 交付：deliver_attachments 工具在本环境仍不可用，改用 OpenResultView 展示当日成稿；定时任务同日二次触发时 12-22 已完成，未重复生成或重推
