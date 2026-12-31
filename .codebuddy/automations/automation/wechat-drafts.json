@@ -513,5 +513,17 @@
     "title": "谷歌Gemini 4代码被盗（AI夜读12.30）",
     "digest": "谷歌确认两款 Gemini 4 代码被盗，TPU 外供且 Meta 租下大笔算力；千诀科技数亿元 B1 轮做跨本体机器人大脑；技巧是让不同目标的第二个模型只做验收。",
     "pushedAt": "2026-12-30T01:42:19.950Z"
+  },
+  "ai-practice-review-2026": {
+    "media_id": "vLBQfF8DVid06M94PLZVZKySx0ytsAE3whrFnOFGyYCxAoSjUmejp_lgtHmlprz1",
+    "title": "2026 的 AI 实践回顾：工具、分身与 Personal Agent",
+    "digest": "从年初试用主流 AI 工具，到用 Vibe Coding 重做个人站、用分身团队改造工作，再到 Personal Agent 进入日常：一份按月份梳理的 2026 年 AI 实践复盘与判断。",
+    "pushedAt": "2026-12-30T17:01:11.278Z"
+  },
+  "2026-12-31": {
+    "media_id": "vLBQfF8DVid06M94PLZVZBnJAMUP4lTt7hJuyII3HSRhh_xtai4OtjNKxk-FYR1I",
+    "title": "365字节教会机器人转笔（AI夜读12.31）",
+    "digest": "阿里双发图像与语音模型，小米机器人连续作业 20 小时折 3,294 个料箱；翁家翌用 365 字节程序让机械手转笔，阿莫代伊称宁可放慢模型开发也要加安全。",
+    "pushedAt": "2026-12-31T02:29:15.278Z"
   }
 }
