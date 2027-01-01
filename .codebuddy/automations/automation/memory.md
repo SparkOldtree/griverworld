@@ -109,6 +109,17 @@
 - 2026-12-21（每日AI资讯 + 公众号推送成功）
 - 2026-12-22（每日AI资讯 + 公众号推送成功）
 - 2026-12-23（定时任务误判日期未产出 → WorkBuddy 手动补跑，每日AI资讯 + 公众号推送成功）
+- 2026-12-24（每日AI资讯 + 公众号推送成功·date +%F 日期规则首跑生效）
+
+## 2027-01-01（每日AI资讯 + 公众号推送成功）
+- 产出：content/news/daily-news-2027-01-01.md（28254 字节，209 行），提交 b76854d、推送 GitHub main（878132b..b76854d）；服务器 git pull 后 HEAD=b76854d，curl https://griver.world/news/daily-news-2027-01-01 返回 200
+- 日期规则：先跑 date +%F 得 2027-01-01（周五 11:08），确认目标文件与 brief 均不存在后完整新生成；本轮为上下文压缩后按任务列表 #82-#86 恢复续跑，未以本文件最新记录（12-31）判断当天已完成
+- 自检：frontmatter 合规（summary 86 汉字 ≤150、tags 固定 5 项），6 个板块 H2 顺序正确 + 信息来源 33 条，条目数 [5,4,6,3,1,3]；G1 最长自然段 288 汉字、超 300 段 0；G2 连续引用组 7 组 [168,288,142,134,108,134,131]、最长 288；融资深读 288；GitHub 三条 231/212/300 均在 200-300；三篇论文正文内均附 arXiv 链接且经 abs 页核对（2612.48994 Omni Agents' Last Exam / 2612.45943 MemGist / 2612.47147 PixelWorld）；剔除 URL 后裸年份仅 2026/2027，敏感/禁用词与盘点句零命中
+- 去重窗口 12-25、28、29、30、31；论文 ID、GitHub 项目、技巧、6 位声音近 5 期零重复；声音覆盖研究者/科学家、公司高管、投资人/观察者、中国声音：Jack Clark、James Landay、Aaron Levie、Kyle Daigle、李开复、Sina Samangooei；近 5 期已用人物（阿莫代伊、翁家翌、Elad Gil、加里·马库斯、辛顿、马斯克、周鸿祎、刘胜与、卡帕西等）全部避开；流形空间创始人武伟按《科创板日报》口径写明博士、前商汤高管、Waymo SimAgents 两连冠，另一来源的「吴为」写法未采用
+- 板块要点：行业动态 5 条（谷歌两款 Gemini Flash API 标准与 Batch 单价翻倍、Grok 5 开放测试智能指数 60 且单任务成本降 52%-89%、River AI 四人 60 天 2304 张 GB300 训出 2.66T 开放权重模型、15 款 harness 单任务成本差 4.1 倍、蚂蚁 LLaDA3.0-Air 自投机解码 3.27 倍）；新元素 4 条（流形空间超 3 亿元 A1 轮深读·WorldScape/PhyCoder/PhyDive·具身 Astra·京东物流落地、OpenAI 停用 Codex 分析功能、昇腾 Atlas 650E 单卡破 5000 tokens/s、Anthropic 30 天数据留存扩至 Opus 5.6）；GitHub 3 类（bytedance/deer-flow 长周期 SuperAgent harness、hatchet-dev/hatchet 持久化编排、firecrawl/firecrawl 智能体数据接入）；技巧「给编码智能体修一套验证循环」（Warp 340→122 测试、Lint 秒级缓存、TLA+ 穷举 4 万状态）；论文 3 篇（专业音视频长任务基准、混合记忆与逐字原文索引、LLM 写 Python 直出 RGB 帧）
+- 经验：① aicpb.com/news 请求 1/1 当日内容时返回「每日AI早报 1/4」错日期页（链接 /news/2026-01-04，含 2025 预测与补贴旧内容），整份未采用，改用 AI Daily Brief 英文归档、腾讯新闻 InfoQ 开年 Flag、NousReport、AI热报、码力雷达、MachineNotes 等明确日期来源；② 涉 FCC 授权、政府政策与政治人物的素材整条舍弃（Starcloud 卫星条目未写入），X 声音只取工程、成本与组织判断；③ 首稿自检命中融资深读 330 汉字、GitHub 第三条整块 323、两处往年裸年份（2024/2025），分别压到 288、300（收紧第四板块注释块）、改为相对表述；GitHub 第三条按历史口径含末尾注释块统计，正文 192 汉字
+- 公众号：简报 .codebuddy/wechat/briefs/2027-01-01.md，标题「谷歌Flash API价格翻倍（AI夜读1.1）」（硬新闻类，12-31 为抓眼球类，轮换合规），digest 92 字符、声明行已含、6 条要点最长段 171 汉字、无盘点句；未生成当日封面、复用默认封面素材 vLBQfF8DVid06M94PLZVZMUflRzaijtD0gdhiPvY955iiotrlKnqqY5Ye6E4roN3，脚本自动裁掉文末信息来源；推送一次成功，🎉 已进草稿箱 media_id vLBQfF8DVid06M94PLZVZJ0ZqS9GAhAo8lBy-Xf2Y6llsR4ULb6-sXeO2o2orHag
+- 微信版核查：最长段 288 汉字、引用组 7 组最长 288、无信息来源标题、无盘点句、声明行在位；交付仍受 deliver_attachments 不可用限制，改用 OpenResultView 展示当日成稿；下期继续先跑 date +%F
 
 ## 2026-12-31（每日AI资讯 + 公众号推送成功）
 - 产出：content/news/daily-news-2026-12-31.md（28323 字节，209 行），提交 32135fb、推送 GitHub main（9d6ba13..32135fb）；服务器 git pull 后 HEAD=32135fb，curl https://griver.world/news/daily-news-2026-12-31 返回 200
@@ -159,13 +170,3 @@
 - 经验：① 首稿自检命中融资深读 329 汉字、信息来源整块 358 汉字、第三篇论文 478 字，分别压到 300、按 275/83 拆两段、删去冗余数字后回到约 300；信息来源 36→35 条是删掉了标注「仅作背景核对、未采用」的奥特曼 X 帖文来源，并把 XABC 来源标题里的阿莫迪改为不点名，与 12-21 的同类处置一致；② 涉联邦监管机构、政府政策、法院裁决、出口管制与政治人物的素材整条舍弃，奥特曼当日 X 帖文虽为全网热点也只作背景核对未写入；③ 当日聚合（nousreport、airebao、itzh、全球 AI 日报第 22 期、AI 早班车、AIDaily）信息高度重叠，靠 arXiv abs 页、GitHub 日榜原始页与 OpenAI 开发者博客做一手核对
 - 公众号：简报 .codebuddy/wechat/briefs/2026-12-25.md，标题「17个AI办婚礼，警报被关了（AI夜读12.25）」（抓眼球类，12-24 为硬新闻类，轮换合规），digest 79 字符、声明行已含、6 条要点最长段 85 汉字、无盘点句；未生成当日封面、复用默认封面素材 vLBQfF8DVid06M94PLZVZMUflRzaijtD0gdhiPvY955iiotrlKnqqY5Ye6E4roN3，脚本自动裁掉文末信息来源；推送一次成功，🎉 已进草稿箱 media_id vLBQfF8DVid06M94PLZVZFLvmtZhyVRA4ajguFLMj9MrOJg8EEqDHt9QkDIPYxik
 - 微信版核查：最长段 300 汉字、引用组 7 组最长 300、无信息来源标题、无盘点句、声明行在位；交付仍受 deliver_attachments 不可用限制，改用 OpenResultView 展示当日成稿；明早继续先跑 date +%F
-
-## 2026-12-24（每日AI资讯 + 公众号推送成功·date +%F 日期规则首跑生效）
-- 产出：content/news/daily-news-2026-12-24.md（37040 字节，244 行），提交 cdf5293、推送 GitHub main（02d27bf..cdf5293）；服务器 git pull 后 HEAD=cdf5293，curl https://griver.world/news/daily-news-2026-12-24 返回 200
-- 日期规则：任务前先跑 date +%F 得 2026-12-24，并确认 content/news/daily-news-2026-12-24.md 不存在，据此完整新生成，未以本文件最新记录判断当天已完成；12-23 的「跨天会话误判日期」未重演
-- 自检：frontmatter 合规（summary 81 汉字 ≤150、tags 固定 5 项），6 个内容板块 H2 顺序正确 + 信息来源（39 条链接），板块条目数 [5,5,6,3,1,3]；G1 最长自然段 293 汉字、超 300 段 0；G2 连续引用块组 6 组 [182,293,169,186,166,164]、最长 293；融资深读 293；GitHub 三条 293/286/285 均在 200-300；3 篇论文正文内均附 arXiv 链接且经 abs 页核对（2612.35593 MiniSkydive / 2612.35514 Do as SIMON Says / 2612.37602 AlienLab）；敏感/禁用词零命中、剔除 URL 后裸年份仅 2026/2027
-- 去重窗口 12-17、18、21、22、23（最近 5 期）；论文、GitHub 项目、技巧、6 位声音近 5 期零重复；声音覆盖研究者/科学家、公司高管、投资人/观察者、中国声音 4 类且每人只作一次观点呈现：李开复、戴雨森、谢尔盖·莱文、梅尔文·约翰逊、李飞飞、傅盛；近 5 期已用黄仁勋、麦坎德利什、斯威尼、安德森、南达、翁荔、杨立昆、Delangue、唐杰、诺姆·布朗、陶哲轩、纳德拉、吴泳铭、王兴兴、Rohan Paul 等全部避开，Karpathy 未用
-- 板块要点：行业动态 5 条（智谱开放 GLM-5.4 754B 权重·同一组层跑两遍、面壁 MiniCPM-o 5.5 与 AgentCPM 全双工全模态上端侧、谷歌安全监督智能体与 OpenRouter Verified ZDR／GitHub Actions OIDC 治理补课、OpenAI GPT-Ada 可编辑 3D 世界、国产模型密集上新与可灵双榜登顶／Seedance 2.6 Flash 0.025 元每秒）；新元素 5 条（燃元科技超 3 亿元早期融资深读·浙大龚薇团队脑世界模型、百度「小搭」、眸深智能 MotionBrain 1.0、古茗接入千问办公、飞猪旅行 AI 指数）；GitHub 3 类（alibaba/open-code-review 确定性管道加 LLM Agent、earendil-works/pi 四件套 Agent 工具包、google/skills 官方技能库）；技巧「把批处理叠在提示词缓存上，让共享前缀一直热着」；论文 3 篇（全双工桌面免训练、机器人不更新权重自改进、348 个光学实验室的科学定律发现基准）
-- 经验：① 首稿自检命中 alibaba/open-code-review 项目正文 305 汉字超 300，删去一句成本表述后降到 293，GitHub 三条复检 293/286/285；② headsupai 当日聚合几乎不含「姓名+身份+具体观点」条目，改用虎嗅、腾讯新闻、bestblogs、APPSO、Google DeepMind 访谈与 RadarAI 补齐六位声音；③ 融资深读写明科研侧模型与数据服务、器械与临床协同、脑世界模型三层收入，并标注仍处早期、测试成绩不等于订单；④ 涉管制、立法、政府会议等素材整条舍弃，只保留产品、融资、基准与论文侧的产业影响
-- 公众号：简报 .codebuddy/wechat/briefs/2026-12-24.md，标题「智谱开源754B，谷歌加安全监督（AI夜读12.24）」（硬新闻类，12-23 为抓眼球类，轮换合规），digest 75 字符、声明行已含、6 条要点最长段 201 汉字、无盘点句；未生成当日封面、复用默认封面素材 vLBQfF8DVid06M94PLZVZMUflRzaijtD0gdhiPvY955iiotrlKnqqY5Ye6E4roN3，脚本自动裁掉文末信息来源；推送一次成功，🎉 已进草稿箱 media_id vLBQfF8DVid06M94PLZVZA75Vmrsxrn3E5vAekH6dwys2467DKt7kKaBHsjw2TEd
-- 交付：deliver_attachments 工具在本环境仍不可用，改用 OpenResultView 展示当日成稿；明早仍须先跑 date +%F，以目标文件是否存在判断当天是否已产出
